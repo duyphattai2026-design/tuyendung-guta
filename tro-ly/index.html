@@ -18,6 +18,8 @@
     .card.done { opacity: 0.55; border-color: #10b981; }
     .badge { display: inline-block; padding: 3px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; background: #0ea5e9; color: #fff; margin-bottom: 6px; }
     .group-title { font-size: 14px; font-weight: 700; color: #fbbf24; margin-bottom: 2px; }
+    .poster-row { display: flex; gap: 10px; align-items: center; margin: 8px 0; }
+    .poster-thumb { width: 84px; height: 84px; object-fit: cover; border-radius: 8px; border: 1px solid #475569; flex-shrink: 0; }
     .post-box { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 10px; font-size: 13px; line-height: 1.5; white-space: pre-wrap; color: #f1f5f9; margin: 8px 0; }
     .actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .btn { flex: 1; min-width: 105px; padding: 10px; border-radius: 8px; border: none; font-weight: 700; font-size: 13px; cursor: pointer; text-align: center; text-decoration: none; }
@@ -100,6 +102,9 @@
         const sIdx = (seed + i * 3) % devStores.length;
         const store = devStores[sIdx];
         const postText = pickNaturalPost(store, seed + i);
+        const imgNum = String(((seed + activeDev * 5 + i) % 20) + 1).padStart(2, '0');
+        const imgFile = 'guta_fnb_' + imgNum + '.jpg';
+        const imgUrl = '../images/' + imgFile;
         const cardKey = 'done8_' + seed + '_' + activeDev + '_' + i;
         const isDone = localStorage.getItem(cardKey) === '1';
 
@@ -108,9 +113,13 @@
             <span class="badge">Nhóm ${i + 1}/8 • ${store.district} (${store.address})</span>
             <div class="group-title">${gObj.name}</div>
             <div style="font-size:11px;color:#94a3b8;word-break:break-all;">${gObj.url}</div>
-            <div class="post-box" id="txt_${i}">${postText}</div>
+            <div class="poster-row">
+              <a href="${imgUrl}" target="_blank"><img class="poster-thumb" src="${imgUrl}" alt="Poster #${imgNum}"></a>
+              <div class="post-box" style="margin:0;flex:1;" id="txt_${i}">${postText}</div>
+            </div>
             <div class="actions">
               <button class="btn btn-copy" onclick="copyText('txt_${i}', this)">📋 Copy chữ</button>
+              <a class="btn btn-done" style="background:#7c3aed;color:#fff;" href="${imgUrl}" download="${imgFile}">🖼️ Tải ảnh #${imgNum}</a>
               <a class="btn btn-open" href="${gObj.url}" target="_blank">🔗 Mở Nhóm</a>
               <button class="btn btn-done" onclick="toggleDone('${cardKey}')">${isDone ? '↩️ Chưa xong' : '✅ Đã đăng'}</button>
             </div>
