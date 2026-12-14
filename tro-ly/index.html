@@ -119,7 +119,7 @@
             </div>
             <div class="actions">
               <button class="btn btn-copy" onclick="copyText('txt_${i}', this)">📋 Copy chữ</button>
-              <a class="btn btn-done" style="background:#7c3aed;color:#fff;" href="${imgUrl}" download="${imgFile}">🖼️ Tải ảnh #${imgNum}</a>
+              <button class="btn btn-done" style="background:#7c3aed;color:#fff;" onclick="downloadUniquePoster('${imgUrl}', '${store.district.replace(/'/g, '')}', '${store.address.replace(/'/g, '')}', this)">🖼️ Tải ảnh mới #${imgNum}</button>
               <a class="btn btn-open" href="${gObj.url}" target="_blank">🔗 Mở Nhóm</a>
               <button class="btn btn-done" onclick="toggleDone('${cardKey}')">${isDone ? '↩️ Chưa xong' : '✅ Đã đăng'}</button>
             </div>
@@ -139,6 +139,75 @@
       `);
 
       document.getElementById('cardsContainer').innerHTML = cards.join('');
+    }
+
+
+    function downloadUniquePoster(imgUrl, district, address, btn) {
+      const oldTxt = btn.textContent;
+      btn.textContent = '⏳ Đang tạo ảnh mới...';
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => {
+        const w = img.width;
+        const h = img.height;
+        // Crop ngẫu nhiên 2-8px mỗi cạnh để đổi kích thước & perceptual hash
+        const cropL = 2 + Math.floor(Math.random() * 6);
+        const cropR = 2 + Math.floor(Math.random() * 6);
+        const cropT = 2 + Math.floor(Math.random() * 6);
+        const cropB = 2 + Math.floor(Math.random() * 6);
+        const outW = w - cropL - cropR;
+        const outH = h - cropT - cropB;
+
+        const canvas = document.createElement('canvas');
+        canvas.width = outW;
+        canvas.height = outH;
+        const ctx = canvas.getContext('2d');
+
+        // Đổi nhẹ sáng/tương phản/màu (mắt thường khó nhận ra nhưng đổi toàn bộ pixel)
+        const br = (97 + Math.random() * 6).toFixed(1);
+        const ct = (98 + Math.random() * 5).toFixed(1);
+        const sat = (98 + Math.random() * 6).toFixed(1);
+        ctx.filter = `brightness(${br}%) contrast(${ct}%) saturate(${sat}%)`;
+        ctx.drawImage(img, cropL, cropT, outW, outH, 0, 0, outW, outH);
+        ctx.filter = 'none';
+
+        // Gắn nhãn nhỏ góc dưới theo đúng quận/quán để khác nội dung ảnh giữa các bài
+        const tag = '📍 ' + district + ' • ' + address;
+        ctx.font = 'bold 24px Arial, sans-serif';
+        const padX = 16;
+        const textW = ctx.measureText(tag).width;
+        const boxW = Math.min(outW - 24, textW + padX * 2);
+        const boxH = 42;
+        const x = 16;
+        const y = outH - boxH - 16;
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.82)';
+        ctx.fillRect(x, y, boxW, boxH);
+        ctx.fillStyle = '#fbbf24';
+        ctx.fillText(tag, x + padX, y + 29, boxW - padX * 2);
+
+        // Nhiễu pixel siêu nhỏ vô hình để MD5/SHA256 duy nhất 100%
+        ctx.fillStyle = `rgba(${Math.floor(Math.random()*255)},${Math.floor(Math.random()*255)},${Math.floor(Math.random()*255)},0.02)`;
+        ctx.fillRect(Math.floor(Math.random()*outW), Math.floor(Math.random()*outH), 2, 2);
+
+        const q = 0.86 + Math.random() * 0.08;
+        canvas.toBlob(blob => {
+          const a = document.createElement('a');
+          const url = URL.createObjectURL(blob);
+          a.href = url;
+          a.download = 'guta_' + Date.now().toString().slice(-6) + '_' + Math.floor(100 + Math.random()*900) + '.jpg';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 3000);
+          btn.textContent = '✅ Đã tải ảnh mới!';
+          setTimeout(() => btn.textContent = oldTxt, 1800);
+        }, 'image/jpeg', q);
+      };
+      img.onerror = () => {
+        btn.textContent = '❌ Lỗi tải ảnh';
+        setTimeout(() => btn.textContent = oldTxt, 1800);
+      };
+      img.src = imgUrl + '?t=' + Date.now();
     }
 
     function copyText(id, btn) {
