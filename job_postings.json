@@ -1,0 +1,4286 @@
+[
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 102 Cống Quỳnh (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>102 Cống Quỳnh</b> (Bến Thành, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "029.102CQ"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "102 Cống Quỳnh, Bến Thành",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 136 Bùi Thị Xuân (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>136 Bùi Thị Xuân</b> (Bến Thành, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "035.136BTX"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "136 Bùi Thị Xuân, Bến Thành",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 66 Phó Đức Chính (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>66 Phó Đức Chính</b> (Bến Thành, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "089.66PDC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "66 Phó Đức Chính, Bến Thành",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 186 Nguyễn Cư Trinh (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>186 Nguyễn Cư Trinh</b> (Cầu Ông Lãnh, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "056.186NCT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "186 Nguyễn Cư Trinh, Cầu Ông Lãnh",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 5 Huỳnh Thúc Kháng (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>5 Huỳnh Thúc Kháng</b> (Sài Gòn, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "013.5HTK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5 Huỳnh Thúc Kháng, Sài Gòn",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 85 Nguyễn Du (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>85 Nguyễn Du</b> (Sài Gòn, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "054.89ND"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "85 Nguyễn Du, Sài Gòn",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 2A Tôn Đức Thắng (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>2A Tôn Đức Thắng</b> (Sài Gòn, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "023.2A4ATDT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2A Tôn Đức Thắng, Sài Gòn",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 27 Nguyễn Bỉnh Khiêm (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>27 Nguyễn Bỉnh Khiêm</b> (Sài Gòn, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "048.27NBK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "27 Nguyễn Bỉnh Khiêm, Sài Gòn",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 4C Nguyễn Thị Minh Khai (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>4C Nguyễn Thị Minh Khai</b> (Sài Gòn, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "060.4C NTMK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4C Nguyễn Thị Minh Khai, Sài Gòn",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 17bis Nguyễn Thị Minh Khai (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>17bis Nguyễn Thị Minh Khai</b> (Sài Gòn, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "042.17NTMK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "17bis Nguyễn Thị Minh Khai, Sài Gòn",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 45 Nguyễn Bỉnh Khiêm (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>45 Nguyễn Bỉnh Khiêm</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "088.45NBK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "45 Nguyễn Bỉnh Khiêm, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 146 Nguyễn Văn Thủ (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>146 Nguyễn Văn Thủ</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "001.146NVT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "146 Nguyễn Văn Thủ, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 80 Trần Quang Khải (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>80 Trần Quang Khải</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "064.80TQK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "80 Trần Quang Khải, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 167 Điện Biên Phủ (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>167 Điện Biên Phủ</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "078.167DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "167 Điện Biên Phủ, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 76 Võ Thị Sáu (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>76 Võ Thị Sáu</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "079.76VTS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "76 Võ Thị Sáu, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 116C Nguyễn Đình Chiểu (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>116C Nguyễn Đình Chiểu</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "092.116C NĐC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116C Nguyễn Đình Chiểu, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 98 Nguyễn Đình Chiểu (Quận 1)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>98 Nguyễn Đình Chiểu</b> (Tân Định, Quận 1, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "002.98NDC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "98 Nguyễn Đình Chiểu, Tân Định",
+        "addressLocality": "Quận 1",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 173 Hai Bà Trưng (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>173 Hai Bà Trưng</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "097.173HBT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "173 Hai Bà Trưng, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 126 Nguyễn Thị Minh Khai (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>126 Nguyễn Thị Minh Khai</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "031.126NTMK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "126 Nguyễn Thị Minh Khai, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — GUTA KIOSK - Lê Quý Đôn (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>GUTA KIOSK - Lê Quý Đôn</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "077.NVSLQĐ"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "GUTA KIOSK - Lê Quý Đôn, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 206 Pasteur (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>206 Pasteur</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "045.206PT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "206 Pasteur, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 100 Nguyễn Thị Minh Khai (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>100 Nguyễn Thị Minh Khai</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "043.100NTMK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100 Nguyễn Thị Minh Khai, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 41 Trần Cao Vân (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>41 Trần Cao Vân</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "016.41TCV"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "41 Trần Cao Vân, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 58C Trần Quốc Thảo (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>58C Trần Quốc Thảo</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "044.58TQT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "58C Trần Quốc Thảo, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 99 Nguyễn Đình Chiểu (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>99 Nguyễn Đình Chiểu</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "057.99NDC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "99 Nguyễn Đình Chiểu, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 58 Cách Mạng Tháng Tám (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>58 Cách Mạng Tháng Tám</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "061.58CMT8"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "58 Cách Mạng Tháng Tám, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 107H Trương Định (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>107H Trương Định</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "085.107H TĐ"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "107H Trương Định, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 58 Võ Văn Tần (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>58 Võ Văn Tần</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "101.58VVT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "58 Võ Văn Tần, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 59 Phạm Ngọc Thạch (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>59 Phạm Ngọc Thạch</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "005.59PNT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "59 Phạm Ngọc Thạch, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 08 Bà Huyện Thanh Quan (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>08 Bà Huyện Thanh Quan</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "041.08BHTQ"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "08 Bà Huyện Thanh Quan, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 290 Nam Kỳ Khởi Nghĩa (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>290 Nam Kỳ Khởi Nghĩa</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "084.290C NKKN"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "290 Nam Kỳ Khởi Nghĩa, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 139 Lý Chính Thắng (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>139 Lý Chính Thắng</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "025.139LCT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "139 Lý Chính Thắng, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 395 Bến Xe Miền Tây (Bình Tân)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>395 Bến Xe Miền Tây</b> (An Lạc, Bình Tân, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV1: <b>24.000 – 26.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "090.BXMT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "395 Bến Xe Miền Tây, An Lạc",
+        "addressLocality": "Bình Tân",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 24000,
+        "maxValue": 26000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 71 Trần Nhân Tôn (Quận 5)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>71 Trần Nhân Tôn</b> (An Đông, Quận 5, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "052.63TNT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "71 Trần Nhân Tôn, An Đông",
+        "addressLocality": "Quận 5",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Dreamhome Gò Vấp (Gò Vấp)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Dreamhome Gò Vấp</b> (An Hội Tây, Gò Vấp, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "098.CC DRH"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dreamhome Gò Vấp, An Hội Tây",
+        "addressLocality": "Gò Vấp",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Thảo Điền (Thủ Đức)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Thảo Điền</b> (An Khánh, Thủ Đức, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "099.4DS65 TD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Thảo Điền, An Khánh",
+        "addressLocality": "Thủ Đức",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 104 Xuân Thuỷ (Thủ Đức)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>104 Xuân Thuỷ</b> (An Khánh, Thủ Đức, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "046.104XT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "104 Xuân Thuỷ, An Khánh",
+        "addressLocality": "Thủ Đức",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 2-4 Đường Số 2 (Bình Tân)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>2-4 Đường Số 2</b> (An Lạc, Bình Tân, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "012.2-4DS2"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2-4 Đường Số 2, An Lạc",
+        "addressLocality": "Bình Tân",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 102 Bàu Cát 2 (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>102 Bàu Cát 2</b> (Bảy Hiền, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "015.102BC2"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "102 Bàu Cát 2, Bảy Hiền",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 158 Cộng Hoà (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>158 Cộng Hoà</b> (Bảy Hiền, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "062.158CH"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "158 Cộng Hoà, Bảy Hiền",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 105 Cộng Hòa (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>105 Cộng Hòa</b> (Bảy Hiền, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "087.105CH"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "105 Cộng Hòa, Bảy Hiền",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 41 Hoàng Hoa Thám (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>41 Hoàng Hoa Thám</b> (Bình Lợi Trung, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "014.41 HHT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "41 Hoàng Hoa Thám, Bình Lợi Trung",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 286 Nguyễn Xí (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>286 Nguyễn Xí</b> (Bình Thạnh, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "104.286NX"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "286 Nguyễn Xí, Bình Thạnh",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 205 Nguyễn Xí (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>205 Nguyễn Xí</b> (Bình Thạnh, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "096.205A NX"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "205 Nguyễn Xí, Bình Thạnh",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 102 Nguyễn Xí (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>102 Nguyễn Xí</b> (Bình Thạnh, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "020.102NX"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "102 Nguyễn Xí, Bình Thạnh",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 138 Trần Huy Liệu (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>138 Trần Huy Liệu</b> (Cầu Kiệu, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "026.138THL"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "138 Trần Huy Liệu, Cầu Kiệu",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 40 Hoa Phượng (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>40 Hoa Phượng</b> (Cầu Kiệu, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "030.40HPG"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "40 Hoa Phượng, Cầu Kiệu",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 30 Hoa Phượng (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>30 Hoa Phượng</b> (Cầu Kiệu, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "032.30HP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "30 Hoa Phượng, Cầu Kiệu",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 462 Phan Xích Long (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>462 Phan Xích Long</b> (Cầu Kiệu, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "105.462PXL"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "462 Phan Xích Long, Cầu Kiệu",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 82 Huỳnh Văn Bánh (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>82 Huỳnh Văn Bánh</b> (Cầu Kiệu, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "021.82HVB"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "82 Huỳnh Văn Bánh, Cầu Kiệu",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 43D Hồ Văn Huê (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>43D Hồ Văn Huê</b> (Đức Nhuận, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "051.43HVH"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "43D Hồ Văn Huê, Đức Nhuận",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Express 111A Nguyễn Trọng Tuyển (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Express 111A Nguyễn Trọng Tuyển</b> (Đức Nhuận, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "303.111A NTT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Express 111A Nguyễn Trọng Tuyển, Đức Nhuận",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 193 Điện Biên Phủ (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>193 Điện Biên Phủ</b> (Gia Định, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "066.211DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "193 Điện Biên Phủ, Gia Định",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 155 Điện Biên Phủ (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>155 Điện Biên Phủ</b> (Gia Định, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "040.155DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "155 Điện Biên Phủ, Gia Định",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 32 Phan Đăng Lưu (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>32 Phan Đăng Lưu</b> (Gia Định, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "024.32B PDL"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "32 Phan Đăng Lưu, Gia Định",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 91 Lê Văn Duyệt (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>91 Lê Văn Duyệt</b> (Gia Định, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "039.91LVD GD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "91 Lê Văn Duyệt, Gia Định",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 121 Hoàng Hoa Thám (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>121 Hoàng Hoa Thám</b> (Gia Định, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "073.121HHT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "121 Hoàng Hoa Thám, Gia Định",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 18 Nguyễn Cư Vân (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>18 Nguyễn Cư Vân</b> (Gia Định, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "093.18NCV"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "18 Nguyễn Cư Vân, Gia Định",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 428 Phan Văn Trị (Gò Vấp)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>428 Phan Văn Trị</b> (Hạnh Thông, Gò Vấp, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "033.428PVT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "428 Phan Văn Trị, Hạnh Thông",
+        "addressLocality": "Gò Vấp",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 1B Nguyễn Kiệm (Gò Vấp)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>1B Nguyễn Kiệm</b> (Hạnh Thông, Gò Vấp, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "008.1BNKM"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1B Nguyễn Kiệm, Hạnh Thông",
+        "addressLocality": "Gò Vấp",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 749 Nguyễn Kiệm (Gò Vấp)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>749 Nguyễn Kiệm</b> (Hạnh Thông, Gò Vấp, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "103.749NK"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "749 Nguyễn Kiệm, Hạnh Thông",
+        "addressLocality": "Gò Vấp",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 30 Phạm Văn Đồng (Gò Vấp)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>30 Phạm Văn Đồng</b> (Hạnh Thông, Gò Vấp, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "004.30PVD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "30 Phạm Văn Đồng, Hạnh Thông",
+        "addressLocality": "Gò Vấp",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 618 Lê Hồng Phong (Quận 10)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>618 Lê Hồng Phong</b> (Hòa Hưng, Quận 10, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "050.618LHP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "618 Lê Hồng Phong, Hòa Hưng",
+        "addressLocality": "Quận 10",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 581 Sư Vạn Hạnh (Quận 10)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>581 Sư Vạn Hạnh</b> (Hòa Hưng, Quận 10, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "072.581SVH"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "581 Sư Vạn Hạnh, Hòa Hưng",
+        "addressLocality": "Quận 10",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 286 Tô Hiến Thành (Quận 10)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>286 Tô Hiến Thành</b> (Hòa Hưng, Quận 10, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "010.286THT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "286 Tô Hiến Thành, Hòa Hưng",
+        "addressLocality": "Quận 10",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Viettel Tower (285 CMT8) (Quận 10)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Viettel Tower (285 CMT8)</b> (Hòa Hưng, Quận 10, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "095.285CMT8"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Viettel Tower (285 CMT8), Hòa Hưng",
+        "addressLocality": "Quận 10",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Express 607 CMT8 (Quận 10)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Express 607 CMT8</b> (Hòa Hưng, Quận 10, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "305.607CMT8"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Express 607 CMT8, Hòa Hưng",
+        "addressLocality": "Quận 10",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 271 Nguyễn Trọng Tuyển (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>271 Nguyễn Trọng Tuyển</b> (Phú Nhuận, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "006.271NTT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "271 Nguyễn Trọng Tuyển, Phú Nhuận",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 29 Huỳnh Văn Bánh (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>29 Huỳnh Văn Bánh</b> (Phú Nhuận, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "067.29HVB"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "29 Huỳnh Văn Bánh, Phú Nhuận",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 02 Trương Quốc Dung (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>02 Trương Quốc Dung</b> (Phú Nhuận, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "082.2TQD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "02 Trương Quốc Dung, Phú Nhuận",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Express 139B Trần Huy Liệu (Phú Nhuận)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Express 139B Trần Huy Liệu</b> (Phú Nhuận, Phú Nhuận, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "302.139THL"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Express 139B Trần Huy Liệu, Phú Nhuận",
+        "addressLocality": "Phú Nhuận",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 40 Ấp Bắc (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>40 Ấp Bắc</b> (Tân Bình, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "038.40ABC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "40 Ấp Bắc, Tân Bình",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Saigon Business School (Quận 7)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Saigon Business School</b> (Tân Mỹ, Quận 7, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "034.SBS PM"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Saigon Business School, Tân Mỹ",
+        "addressLocality": "Quận 7",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 60A Trường Sơn (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>60A Trường Sơn</b> (Tân Sơn Hòa, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "075.60A TS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "60A Trường Sơn, Tân Sơn Hòa",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 40 Lam Sơn (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>40 Lam Sơn</b> (Tân Sơn Hòa, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "009.40LS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "40 Lam Sơn, Tân Sơn Hòa",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 111 Bạch Đằng (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>111 Bạch Đằng</b> (Tân Sơn Hòa, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "058.111BD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "111 Bạch Đằng, Tân Sơn Hòa",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 32 Bạch Đằng (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>32 Bạch Đằng</b> (Tân Sơn Hòa, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "053.32BD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "32 Bạch Đằng, Tân Sơn Hòa",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 2 Đặng Văn Sâm (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>2 Đặng Văn Sâm</b> (Tân Sơn Hòa, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "022.2DVS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Đặng Văn Sâm, Tân Sơn Hòa",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 19 Ba Gia (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>19 Ba Gia</b> (Tân Sơn Nhất, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "091.19BBG"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "19 Ba Gia, Tân Sơn Nhất",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 54 Út Tịch (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>54 Út Tịch</b> (Tân Sơn Nhất, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "071.54UT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "54 Út Tịch, Tân Sơn Nhất",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 649 Hoàng Văn Thụ (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>649 Hoàng Văn Thụ</b> (Tân Sơn Nhất, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "003.NVSLB"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "649 Hoàng Văn Thụ, Tân Sơn Nhất",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 07 Thăng Long (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>07 Thăng Long</b> (Tân Sơn Nhất, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "069.07TL"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "07 Thăng Long, Tân Sơn Nhất",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — GUTA KIOSK Hậu Giang (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>GUTA KIOSK Hậu Giang</b> (Tân Sơn Nhất, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "074.NVSHG"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "GUTA KIOSK Hậu Giang, Tân Sơn Nhất",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 66 Phổ Quang (Tân Bình)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>66 Phổ Quang</b> (Tân Sơn Nhất, Tân Bình, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "080.66PQ"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "66 Phổ Quang, Tân Sơn Nhất",
+        "addressLocality": "Tân Bình",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — TTC Quận 7 (KCX Tân Thuận) (Quận 7)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>TTC Quận 7 (KCX Tân Thuận)</b> (Tân Thuận, Quận 7, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "065.D1 KCXTT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "TTC Quận 7 (KCX Tân Thuận), Tân Thuận",
+        "addressLocality": "Quận 7",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Renesas (KCX Tân Thuận) (Quận 7)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Renesas (KCX Tân Thuận)</b> (Tân Thuận, Quận 7, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "049.KCXTT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Renesas (KCX Tân Thuận), Tân Thuận",
+        "addressLocality": "Quận 7",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 579 Điện Biên Phủ (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>579 Điện Biên Phủ</b> (Thạnh Mỹ Tây, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "028.579DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "579 Điện Biên Phủ, Thạnh Mỹ Tây",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 2 Đường D1 (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>2 Đường D1</b> (Thạnh Mỹ Tây, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "018.02D1"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Đường D1, Thạnh Mỹ Tây",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 655 Điện Biên Phủ (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>655 Điện Biên Phủ</b> (Thạnh Mỹ Tây, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "036.655DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "655 Điện Biên Phủ, Thạnh Mỹ Tây",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 135 Nguyễn Hữu Cảnh (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>135 Nguyễn Hữu Cảnh</b> (Thạnh Mỹ Tây, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "076.135NHC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "135 Nguyễn Hữu Cảnh, Thạnh Mỹ Tây",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 520 Điện Biên Phủ (Bình Thạnh)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>520 Điện Biên Phủ</b> (Thạnh Mỹ Tây, Bình Thạnh, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "017.520DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "520 Điện Biên Phủ, Thạnh Mỹ Tây",
+        "addressLocality": "Bình Thạnh",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 133C Chương Dương (Thủ Đức)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>133C Chương Dương</b> (Thủ Đức, Thủ Đức, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "094.133C CD"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "133C Chương Dương, Thủ Đức",
+        "addressLocality": "Thủ Đức",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 981 Hoàng Sa (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>981 Hoàng Sa</b> (Nhiêu Lộc, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "027.981HS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "981 Hoàng Sa, Nhiêu Lộc",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 658 Cách Mạng Tháng Tám (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>658 Cách Mạng Tháng Tám</b> (Nhiêu Lộc, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "055.658CMT8"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "658 Cách Mạng Tháng Tám, Nhiêu Lộc",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Kiosk 1115 Hoàng Sa (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Kiosk 1115 Hoàng Sa</b> (Nhiêu Lộc, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "019.NVSHS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kiosk 1115 Hoàng Sa, Nhiêu Lộc",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Express 873 Hoàng Sa (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Express 873 Hoàng Sa</b> (Nhiêu Lộc, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "301.873HS"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Express 873 Hoàng Sa, Nhiêu Lộc",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 599 Điện Biên Phủ (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>599 Điện Biên Phủ</b> (Bàn Cờ, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "059.599DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "599 Điện Biên Phủ, Bàn Cờ",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 549 Điện Biên Phủ (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>549 Điện Biên Phủ</b> (Bàn Cờ, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "011.549DBP"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "549 Điện Biên Phủ, Bàn Cờ",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 457 Nguyễn Đình Chiểu (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>457 Nguyễn Đình Chiểu</b> (Bàn Cờ, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "007.457NDC"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "457 Nguyễn Đình Chiểu, Bàn Cờ",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — 248 Võ Văn Tần (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>248 Võ Văn Tần</b> (Bàn Cờ, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "081.248VVT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "248 Võ Văn Tần, Bàn Cờ",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Express 115C Trần Quốc Thảo (Quận 3)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Express 115C Trần Quốc Thảo</b> (Xuân Hòa, Quận 3, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "306.115CTQT"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Express 115C Trần Quốc Thảo, Xuân Hòa",
+        "addressLocality": "Quận 3",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Nhân Viên Bán Hàng / Pha Chế GUTA Cafe — Express 54 Song Hành (Thủ Đức)",
+    "description": "<p>GUTA Cafe tuyển dụng Nhân viên Bán hàng (Thu ngân – Phục vụ – Pha chế) làm việc tại chi nhánh <b>Express 54 Song Hành</b> (Thảo Điền, Thủ Đức, TP.HCM).</p>\n      <ul>\n        <li>Mức lương KV2: <b>22.000 – 24.000đ/giờ</b> (Ca đêm 30.000đ/h | Lưu động 27.000đ/h | PTCH 27.000–29.000đ/h).</li>\n        <li>Thưởng chuyên cần: 100.000 – 300.000đ/tháng.</li>\n        <li>Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h.</li>\n        <li>Không yêu cầu kinh nghiệm — được đào tạo từ đầu.</li>\n      </ul>",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "GUTA Cafe",
+      "value": "304.54SH"
+    },
+    "datePosted": "2026-12-14",
+    "validThrough": "2027-02-12",
+    "employmentType": [
+      "PART_TIME",
+      "FULL_TIME"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GUTA Cafe",
+      "sameAs": "https://duyphattai2026-design.github.io/tuyendung-guta"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Express 54 Song Hành, Thảo Điền",
+        "addressLocality": "Thủ Đức",
+        "addressRegion": "TP. Hồ Chí Minh",
+        "addressCountry": "VN"
+      }
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "VND",
+      "value": {
+        "@type": "QuantitativeValue",
+        "minValue": 22000,
+        "maxValue": 24000,
+        "unitText": "HOUR"
+      }
+    }
+  }
+]

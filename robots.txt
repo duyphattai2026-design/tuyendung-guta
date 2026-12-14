@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duyphattai2026-design.github.io/tuyendung-guta/sitemap.xml
