@@ -118,7 +118,9 @@
               <div class="post-box" style="margin:0;flex:1;" id="txt_${i}">${postText}</div>
             </div>
             <div class="actions">
-              <button class="btn btn-copy" style="background:linear-gradient(135deg,#2563eb,#7c3aed);" onclick="copyAndDownload('txt_${i}', '${imgUrl}', '${store.district.replace(/'/g, '')}', '${store.address.replace(/'/g, '')}', this)">⚡ Copy chữ + Tải ảnh mới #${imgNum}</button>
+              <button class="btn btn-copy" onclick="copyText('txt_${i}', this)">📋 Copy Chữ</button>
+              <button class="btn btn-done" style="background:#7c3aed;color:#fff;" onclick="downloadNewImage(${i}, '${imgUrl}', '${store.district.replace(/'/g, '')}', '${store.address.replace(/'/g, '')}', this)">⬇️ Tải Ảnh Mới #${imgNum}</button>
+              <button class="btn btn-done" style="background:#0284c7;color:#fff;" onclick="copyNewImage(${i}, '${imgUrl}', '${store.district.replace(/'/g, '')}', '${store.address.replace(/'/g, '')}', this)">📎 Copy Ảnh (PC)</button>
               <a class="btn btn-open" href="${gObj.url}" target="_blank">🔗 Mở Nhóm</a>
               <button class="btn btn-done" onclick="toggleDone('${cardKey}')">${isDone ? '↩️ Chưa xong' : '✅ Đã đăng'}</button>
             </div>
