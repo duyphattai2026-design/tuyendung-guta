@@ -208,39 +208,63 @@
     async function copyNewImage(idx, imgUrl, district, address, btn) {
       const oldTxt = btn.textContent;
       btn.textContent = '⏳ Đang copy...';
-      mutateToCanvas(imgUrl, district, address, async (err, canvas) => {
-        if (err) { btn.textContent = '❌ Lỗi'; setTimeout(() => btn.textContent = oldTxt, 1500); return; }
+      try {
+        if (navigator.clipboard && window.ClipboardItem) {
+          const blobPromise = new Promise((resolve, reject) => {
+            mutateToCanvas(imgUrl, district, address, (err, canvas) => {
+              if (err) return reject(err);
+              const thumb = document.getElementById('thumb_' + idx);
+              if (thumb) thumb.src = canvas.toDataURL('image/png');
+              canvas.toBlob(b => b ? resolve(b) : reject(new Error('toBlob failed')), 'image/png');
+            });
+          });
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blobPromise })]);
+          btn.textContent = '✅ Đã Copy Ảnh! (Ctrl+V)';
+          setTimeout(() => btn.textContent = oldTxt, 2000);
+          return;
+        }
+      } catch (e) {
+        console.warn('ClipboardItem error:', e);
+      }
+      // Fallback: tải file nếu thiết bị không hỗ trợ ClipboardItem
+      mutateToCanvas(imgUrl, district, address, (err, canvas) => {
+        if (err) { btn.textContent = '❌ Lỗi ảnh'; setTimeout(() => btn.textContent = oldTxt, 1500); return; }
         const dataUrl = canvas.toDataURL('image/png');
         const thumb = document.getElementById('thumb_' + idx);
         if (thumb) thumb.src = dataUrl;
-        canvas.toBlob(async (blob) => {
-          try {
-            if (navigator.clipboard && window.ClipboardItem) {
-              await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
-              btn.textContent = '✅ Đã Copy Ảnh! (Ctrl+V)';
-            } else {
-              throw new Error('Thiết bị không hỗ trợ copy ảnh trực tiếp');
-            }
-          } catch {
-            // Fallback tải file nếu trình duyệt không cho copy ảnh vào clipboard
-            const a = document.createElement('a');
-            a.href = URL.createObjectURL(blob);
-            a.download = 'guta_' + Date.now().toString().slice(-6) + '.png';
-            document.body.appendChild(a); a.click(); a.remove();
-            btn.textContent = '⬇️ Đã tải file ảnh!';
-          }
-          setTimeout(() => btn.textContent = oldTxt, 2000);
-        }, 'image/png');
+        const a = document.createElement('a');
+        a.href = dataUrl;
+        a.download = 'guta_' + Date.now().toString().slice(-6) + '.png';
+        document.body.appendChild(a); a.click(); a.remove();
+        btn.textContent = '⬇️ Đã tải file ảnh!';
+        setTimeout(() => btn.textContent = oldTxt, 2000);
       });
     }
 
     function copyText(id, btn) {
       const txt = document.getElementById(id).innerText;
-      navigator.clipboard.writeText(txt).then(() => {
+      const done = () => {
         const old = btn.textContent;
-        btn.textContent = '✅ Đã Copy!';
+        btn.textContent = '✅ Đã Copy Chữ!';
         setTimeout(() => btn.textContent = old, 1500);
-      });
+      };
+      const fallback = () => {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try { document.execCommand('copy'); } catch {}
+        ta.remove();
+        done();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
     }
 
     function toggleDone(key) {
