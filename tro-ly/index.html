@@ -3,37 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trợ Lý 4 Thiết Bị (8 Nhóm/Máy) — GUTA Tuyển Dụng</title>
+  <title>Trợ Lý Tuyển Dụng GUTA — 4 Thiết Bị</title>
   <style>
+    :root { --bg: #f1f5f9; --card: #ffffff; --ink: #0f172a; --muted: #64748b; --line: #e2e8f0; --brand: #1d4ed8; --brand-dark: #1e3a8a; --ok: #059669; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
-    .top { background: #1e293b; padding: 14px 16px; border-bottom: 1px solid #334155; text-align: center; }
-    .top h1 { margin: 0; font-size: 18px; color: #f8fafc; }
-    .top p { margin: 4px 0 0; font-size: 12px; color: #94a3b8; }
-    .tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 12px; max-width: 720px; margin: 0 auto; }
-    .tab-btn { padding: 10px 8px; border-radius: 10px; border: 1px solid #334155; background: #1e293b; color: #cbd5e1; font-weight: 600; font-size: 13px; cursor: pointer; }
-    .tab-btn.active { background: #2563eb; color: #fff; border-color: #3b82f6; }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 0 12px 40px; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px; margin-bottom: 12px; }
-    .card.done { opacity: 0.55; border-color: #10b981; }
-    .badge { display: inline-block; padding: 3px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; background: #0ea5e9; color: #fff; margin-bottom: 6px; }
-    .group-title { font-size: 14px; font-weight: 700; color: #fbbf24; margin-bottom: 2px; }
-    .poster-row { display: flex; gap: 10px; align-items: center; margin: 8px 0; }
-    .poster-thumb { width: 84px; height: 84px; object-fit: cover; border-radius: 8px; border: 1px solid #475569; flex-shrink: 0; }
-    .post-box { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 10px; font-size: 13px; line-height: 1.5; white-space: pre-wrap; color: #f1f5f9; margin: 8px 0; }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn { flex: 1; min-width: 105px; padding: 10px; border-radius: 8px; border: none; font-weight: 700; font-size: 13px; cursor: pointer; text-align: center; text-decoration: none; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 18px 16px 14px; text-align: center; }
+    .hero h1 { margin: 0; font-size: 18px; letter-spacing: -0.2px; }
+    .hero p { margin: 5px 0 0; font-size: 12px; color: #cbd5e1; }
+    .tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 12px; max-width: 740px; margin: 0 auto; }
+    .tab-btn { padding: 11px 10px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: #334155; font-weight: 700; font-size: 13px; cursor: pointer; box-shadow: 0 1px 3px rgba(15,23,42,0.05); transition: all 0.15s; }
+    .tab-btn.active { background: var(--brand); color: #fff; border-color: var(--brand); box-shadow: 0 4px 12px rgba(29,78,216,0.25); }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 0 12px 48px; }
+    .progress-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(15,23,42,0.04); }
+    .progress-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
+    .bar-bg { height: 8px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin-top: 8px; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #10b981); transition: width 0.25s; }
+    .btn-refresh { padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; cursor: pointer; font-size: 12px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 15px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(15,23,42,0.05); }
+    .card.done { opacity: 0.58; border-color: #10b981; background: #f8fafc; }
+    .card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 700; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .badge.kv1 { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
+    .group-title { font-size: 15px; font-weight: 700; color: #0f172a; margin: 2px 0; }
+    .group-url { font-size: 11px; color: var(--muted); word-break: break-all; margin-bottom: 8px; }
+    .post-edit { width: 100%; min-height: 155px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 11px; font-family: inherit; font-size: 13.5px; line-height: 1.55; color: #0f172a; resize: vertical; }
+    .post-edit:focus { outline: 2px solid #93c5fd; background: #fff; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .btn { flex: 1; min-width: 110px; padding: 11px 10px; border-radius: 10px; border: none; font-weight: 700; font-size: 13px; cursor: pointer; text-align: center; text-decoration: none; transition: transform 0.08s; }
+    .btn:active { transform: scale(0.98); }
     .btn-copy { background: #2563eb; color: #fff; }
-    .btn-open { background: #10b981; color: #fff; }
-    .btn-done { background: #334155; color: #e2e8f0; }
-    .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 12px; color: #94a3b8; gap: 8px; flex-wrap: wrap; }
-    .btn-refresh { padding: 6px 12px; border-radius: 8px; border: 1px solid #475569; background: #1e293b; color: #f8fafc; cursor: pointer; font-size: 12px; }
+    .btn-open { background: #059669; color: #fff; }
+    .btn-done { background: #e2e8f0; color: #334155; }
+    .card.done .btn-done { background: #10b981; color: #fff; }
+    .sub-link { font-size: 11.5px; color: #64748b; margin-top: 8px; display: flex; justify-content: space-between; align-items: center; }
+    .sub-link a { color: #2563eb; text-decoration: none; font-weight: 600; }
   </style>
 </head>
 <body>
-  <div class="top">
-    <h1>📱 Trợ Lý 4 Thiết Bị — 8 Nhóm Giá Trị Nhất/Máy</h1>
-    <p>32 nhóm F&B & Quận chất lượng cao • Giãn cách 4–5 phút/nhóm khi bấm tay</p>
+  <div class="hero">
+    <h1>☕ TRỢ LÝ TUYỂN DỤNG GUTA — 4 THIẾT BỊ</h1>
+    <p>Tin chữ chuẩn chỉnh • Văn phong người thật • 8 nhóm giá trị nhất / máy</p>
   </div>
 
   <div class="tabs">
@@ -44,10 +54,14 @@
   </div>
 
   <div class="wrap">
-    <div class="toolbar">
-      <span id="dateLabel"></span>
-      <button class="btn-refresh" onclick="shuffleSeed()">🔄 Đảo thứ tự quán</button>
+    <div class="progress-card">
+      <div class="progress-top">
+        <span id="dateLabel"></span>
+        <button class="btn-refresh" onclick="shuffleSeed()">🔄 Đổi bộ quán & mẫu mới</button>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" id="progressBar" style="width:0%"></div></div>
     </div>
+
     <div id="cardsContainer"></div>
   </div>
 
@@ -70,19 +84,46 @@
       return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate() + extraSeed;
     }
 
-    function pickNaturalPost(store, variantIdx) {
-      const rate = store.region === 'KV1' ? '24–26K/h' : '22–24K/h';
+    function pickPolishedPost(store, variantIdx) {
+      const rate = store.region === 'KV1' ? '24.000 – 26.000đ/giờ' : '22.000 – 24.000đ/giờ';
       const templates = [
-        `Quán GUTA chỗ mình ở ${store.address} (${store.district}) đang thiếu 2 bạn phụ ca sáng với ca chiều (${rate} + chuyên cần 100–300K, ca đêm 30K/h). Không cần kinh nghiệm đâu, làm chung toàn các bạn trẻ vui vẻ. Ai ở gần ${store.district} bình luận bên dưới mình gửi link đăng ký qua làm thử nha.`,
-        `Bên mình ở GUTA ${store.address}, ${store.district} đang cần thêm bạn bán hàng/pha chế xoay ca 4 tiếng cho hợp lịch học, lịch thi. Lương ${rate} + chuyên cần rõ ràng. Bạn nào gần khu vực ${store.district} muốn đi làm ngay tuần này comment tên quận mình nhắn địa chỉ cụ thể nhé.`,
-        `Tìm đồng đội làm cùng ở GUTA ${store.address} (${store.ward}, ${store.district}): ca 4 tiếng sáng/chiều/tối tự chọn, không yêu cầu kinh nghiệm (được chỉ từ đầu), thu nhập ${rate} (ca đêm 30K/h). Bạn nào đang kiếm việc quanh ${store.district} chấm (.) bên dưới mình gửi form đăng ký nhanh nha!`,
-        `GUTA ${store.address} (${store.district}) đang cần gấp nhân viên bán hàng ca 4h linh hoạt (06h-10h, 10h-14h, 14h-18h, 18h-22h). Lương ${rate} + thưởng chuyên cần, vào làm được hướng dẫn từ đầu. Ai đi làm ngay được comment bên dưới nha!`
+        `☕ GUTA CAFE ${store.district.toUpperCase()} TUYỂN ĐỒNG ĐỘI BÁN HÀNG – PHA CHẾ
+📍 Điểm làm việc: ${store.address} (${store.ward}, ${store.district})
+
+• Thu nhập: ${rate} + Thưởng chuyên cần 100K – 300K/tháng (Ca đêm 30K/h)
+• Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h
+• Không yêu cầu kinh nghiệm — được đào tạo quy trình bài bản từ đầu
+
+👉 Bạn nào ở gần ${store.district} bình luận bên dưới mình gửi link chọn ca đi làm ngay nha!`,
+
+        `✨ VIỆC LÀM GẦN NHÀ ${store.district.toUpperCase()} — GUTA CAFE TUYỂN PART-TIME / FULL-TIME
+
+📌 Chi nhánh đang thiếu ca: ${store.address}, ${store.district}
+💰 Lương rõ ràng: ${rate} (Lưu động 27K/h • Ca đêm 30K/h • PTCH 27–29K/h)
+⏰ Tự chọn ca theo lịch học/lịch thi: Sáng (06h–10h) • Trưa (10h–14h) • Chiều (14h–18h) • Tối (18h–22h)
+✅ Nhận việc đi làm ngay, môi trường trẻ trung thân thiện
+
+💬 Comment tên Quận hoặc inbox mình để xếp lịch phỏng vấn nhanh trong ngày nhé!`,
+
+        `🔥 GUTA CAFE TUYỂN GẤP NHÂN VIÊN BÁN HÀNG & PHA CHẾ TẠI ${store.district.toUpperCase()}
+
+Bạn đang tìm công việc ổn định, đi làm sát nhà, thu nhập minh bạch?
+• Địa điểm: GUTA ${store.address} — ${store.ward}, ${store.district}
+• Mức lương: ${rate} + Chuyên cần đến 300K/tháng + Thưởng KPI
+• Lộ trình lên Phụ trách Cửa hàng (27–29K/h) & Cửa hàng trưởng (7–9 triệu/tháng)
+
+👇 Để lại bình luận bên dưới, bên mình nhắn ngay thông tin nhận việc cho bạn nhé!`,
+
+        `☕ GUTA ${store.address} (${store.district}) đang cần thêm 2 bạn phụ ca sáng & chiều (4 tiếng/ca).
+💵 Lương ${rate} + chuyên cần 100–300K, ca đêm 30K/h. Không cần kinh nghiệm, chỉ cần vui vẻ chăm chỉ.
+⏰ Chọn ca linh hoạt theo lịch cá nhân: 06h–10h | 10h–14h | 14h–18h | 18h–22h.
+👉 Ai ở gần khu vực ${store.district} bình luận bên dưới mình gửi địa chỉ qua thử việc ngay nha!`
       ];
       return templates[variantIdx % templates.length];
     }
 
     function pickCommentReply(store) {
-      return `Bạn ở ${store.district} thử ghé GUTA ${store.address} nha, đang thiếu ca 4 tiếng (${store.region === 'KV1' ? '24-26K/h' : '22-24K/h'} + chuyên cần), không cần kinh nghiệm. Bạn điền nhanh vào đây để HR xếp lịch phỏng vấn gần nhà nha: https://duyphattai2026-design.github.io/tuyendung-guta/apply/?store=${encodeURIComponent(store.code)}`;
+      return `Bạn ở ${store.district} thử ghé GUTA ${store.address} nha, đang thiếu ca 4 tiếng (${store.region === 'KV1' ? '24–26K/h' : '22–24K/h'} + chuyên cần), không cần kinh nghiệm. Bạn điền nhanh vào đây để HR xếp lịch phỏng vấn gần nhà nha: https://duyphattai2026-design.github.io/tuyendung-guta/apply/?store=${encodeURIComponent(store.code)}`;
     }
 
     function shuffleSeed() {
@@ -90,165 +131,14 @@
       render();
     }
 
-    function render() {
-      const seed = getDaySeed();
-      const dev = DEVICE_AREAS[activeDev];
-      const devStores = STORES.filter(s => dev.districts.includes(s.district));
-      document.getElementById('dateLabel').textContent = '📅 Hôm nay • ' + dev.name + ' (8 nhóm chất lượng nhất)';
-
-      const cards = [];
-      for (let i = 0; i < 8; i++) {
-        const gObj = TOP_GROUPS[dev.sliceStart + i];
-        const sIdx = (seed + i * 3) % devStores.length;
-        const store = devStores[sIdx];
-        const postText = pickNaturalPost(store, seed + i);
-        const imgNum = String(((seed + activeDev * 5 + i) % 20) + 1).padStart(2, '0');
-        const imgFile = 'guta_fnb_' + imgNum + '.jpg';
-        const imgUrl = '../images/' + imgFile;
-        const cardKey = 'done8_' + seed + '_' + activeDev + '_' + i;
-        const isDone = localStorage.getItem(cardKey) === '1';
-
-        cards.push(`
-          <div class="card ${isDone ? 'done' : ''}" id="card_${i}">
-            <span class="badge">Nhóm ${i + 1}/8 • ${store.district} (${store.address})</span>
-            <div class="group-title">${gObj.name}</div>
-            <div style="font-size:11px;color:#94a3b8;word-break:break-all;">${gObj.url}</div>
-            <div class="poster-row">
-              <a href="${imgUrl}" target="_blank"><img class="poster-thumb" id="thumb_${i}" src="${imgUrl}" alt="Poster #${imgNum}"></a>
-              <div class="post-box" style="margin:0;flex:1;" id="txt_${i}">${postText}</div>
-            </div>
-            <div class="actions">
-              <button class="btn btn-copy" onclick="copyText('txt_${i}', this)">📋 Copy Chữ</button>
-              <button class="btn btn-done" style="background:#7c3aed;color:#fff;" onclick="downloadNewImage(${i}, '${imgUrl}', '${store.district.replace(/'/g, '')}', '${store.address.replace(/'/g, '')}', this)">⬇️ Tải Ảnh Mới #${imgNum}</button>
-              <button class="btn btn-done" style="background:#0284c7;color:#fff;" onclick="copyNewImage(${i}, '${imgUrl}', '${store.district.replace(/'/g, '')}', '${store.address.replace(/'/g, '')}', this)">📎 Copy Ảnh (PC)</button>
-              <a class="btn btn-open" href="${gObj.url}" target="_blank">🔗 Mở Nhóm</a>
-              <button class="btn btn-done" onclick="toggleDone('${cardKey}')">${isDone ? '↩️ Chưa xong' : '✅ Đã đăng'}</button>
-            </div>
-          </div>
-        `);
-      }
-
-      const cmtStore = devStores[seed % devStores.length];
-      cards.push(`
-        <div class="card" style="border-color:#0ea5e9;">
-          <span class="badge" style="background:#8b5cf6;">💬 Mẫu Comment mời người đang tìm việc</span>
-          <div class="post-box" id="txt_cmt">${pickCommentReply(cmtStore)}</div>
-          <div class="actions">
-            <button class="btn btn-copy" onclick="copyText('txt_cmt', this)">📋 Copy câu trả lời</button>
-          </div>
-        </div>
-      `);
-
-      document.getElementById('cardsContainer').innerHTML = cards.join('');
-    }
-
-
-
-
-    function mutateToCanvas(imgUrl, district, address, cb) {
-      const img = new Image();
-      img.crossOrigin = 'anonymous';
-      img.onload = () => {
-        const w = img.width, h = img.height;
-        const cropL = 2 + Math.floor(Math.random() * 6);
-        const cropR = 2 + Math.floor(Math.random() * 6);
-        const cropT = 2 + Math.floor(Math.random() * 6);
-        const cropB = 2 + Math.floor(Math.random() * 6);
-        const outW = w - cropL - cropR;
-        const outH = h - cropT - cropB;
-
-        const canvas = document.createElement('canvas');
-        canvas.width = outW;
-        canvas.height = outH;
-        const ctx = canvas.getContext('2d');
-
-        const br = (97 + Math.random() * 6).toFixed(1);
-        const ct = (98 + Math.random() * 5).toFixed(1);
-        const sat = (98 + Math.random() * 6).toFixed(1);
-        ctx.filter = `brightness(${br}%) contrast(${ct}%) saturate(${sat}%)`;
-        ctx.drawImage(img, cropL, cropT, outW, outH, 0, 0, outW, outH);
-        ctx.filter = 'none';
-
-        const tag = '📍 ' + district + ' • ' + address;
-        ctx.font = 'bold 24px Arial, sans-serif';
-        const padX = 16;
-        const textW = ctx.measureText(tag).width;
-        const boxW = Math.min(outW - 24, textW + padX * 2);
-        const boxH = 42;
-        ctx.fillStyle = 'rgba(15, 23, 42, 0.84)';
-        ctx.fillRect(16, outH - boxH - 16, boxW, boxH);
-        ctx.fillStyle = '#fbbf24';
-        ctx.fillText(tag, 16 + padX, outH - 16 - 13, boxW - padX * 2);
-
-        ctx.fillStyle = `rgba(${Math.floor(Math.random()*255)},${Math.floor(Math.random()*255)},${Math.floor(Math.random()*255)},0.02)`;
-        ctx.fillRect(Math.floor(Math.random()*outW), Math.floor(Math.random()*outH), 2, 2);
-        cb(null, canvas);
-      };
-      img.onerror = () => cb(new Error('Không tải được ảnh gốc'));
-      img.src = imgUrl + '?t=' + Date.now();
-    }
-
-    function downloadNewImage(idx, imgUrl, district, address, btn) {
-      const oldTxt = btn.textContent;
-      btn.textContent = '⏳ Đang tạo...';
-      mutateToCanvas(imgUrl, district, address, (err, canvas) => {
-        if (err) { btn.textContent = '❌ Lỗi'; setTimeout(() => btn.textContent = oldTxt, 1500); return; }
-        const dataUrl = canvas.toDataURL('image/jpeg', 0.9);
-        const thumb = document.getElementById('thumb_' + idx);
-        if (thumb) thumb.src = dataUrl;
-        const a = document.createElement('a');
-        a.href = dataUrl;
-        a.download = 'guta_' + Date.now().toString().slice(-6) + '_' + Math.floor(100 + Math.random()*900) + '.jpg';
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        btn.textContent = '✅ Đã tải ảnh mới!';
-        setTimeout(() => btn.textContent = oldTxt, 1800);
-      });
-    }
-
-    async function copyNewImage(idx, imgUrl, district, address, btn) {
-      const oldTxt = btn.textContent;
-      btn.textContent = '⏳ Đang copy...';
-      try {
-        if (navigator.clipboard && window.ClipboardItem) {
-          const blobPromise = new Promise((resolve, reject) => {
-            mutateToCanvas(imgUrl, district, address, (err, canvas) => {
-              if (err) return reject(err);
-              const thumb = document.getElementById('thumb_' + idx);
-              if (thumb) thumb.src = canvas.toDataURL('image/png');
-              canvas.toBlob(b => b ? resolve(b) : reject(new Error('toBlob failed')), 'image/png');
-            });
-          });
-          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blobPromise })]);
-          btn.textContent = '✅ Đã Copy Ảnh! (Ctrl+V)';
-          setTimeout(() => btn.textContent = oldTxt, 2000);
-          return;
-        }
-      } catch (e) {
-        console.warn('ClipboardItem error:', e);
-      }
-      // Fallback: tải file nếu thiết bị không hỗ trợ ClipboardItem
-      mutateToCanvas(imgUrl, district, address, (err, canvas) => {
-        if (err) { btn.textContent = '❌ Lỗi ảnh'; setTimeout(() => btn.textContent = oldTxt, 1500); return; }
-        const dataUrl = canvas.toDataURL('image/png');
-        const thumb = document.getElementById('thumb_' + idx);
-        if (thumb) thumb.src = dataUrl;
-        const a = document.createElement('a');
-        a.href = dataUrl;
-        a.download = 'guta_' + Date.now().toString().slice(-6) + '.png';
-        document.body.appendChild(a); a.click(); a.remove();
-        btn.textContent = '⬇️ Đã tải file ảnh!';
-        setTimeout(() => btn.textContent = oldTxt, 2000);
-      });
-    }
-
     function copyText(id, btn) {
-      const txt = document.getElementById(id).innerText;
+      const el = document.getElementById(id);
+      const txt = el.value !== undefined ? el.value : el.innerText;
       const done = () => {
         const old = btn.textContent;
-        btn.textContent = '✅ Đã Copy Chữ!';
-        setTimeout(() => btn.textContent = old, 1500);
+        btn.textContent = '✅ Đã Copy!';
+        btn.style.background = '#059669';
+        setTimeout(() => { btn.textContent = old; btn.style.background = ''; }, 1500);
       };
       const fallback = () => {
         const ta = document.createElement('textarea');
@@ -273,6 +163,65 @@
       const cur = localStorage.getItem(key) === '1';
       localStorage.setItem(key, cur ? '0' : '1');
       render();
+    }
+
+    function render() {
+      const seed = getDaySeed();
+      const dev = DEVICE_AREAS[activeDev];
+      const devStores = STORES.filter(s => dev.districts.includes(s.district));
+
+      let doneCount = 0;
+      const cards = [];
+      for (let i = 0; i < 8; i++) {
+        const gObj = TOP_GROUPS[dev.sliceStart + i];
+        const sIdx = (seed + i * 3) % devStores.length;
+        const store = devStores[sIdx];
+        const postText = pickPolishedPost(store, seed + i);
+        const cardKey = 'done_v2_' + seed + '_' + activeDev + '_' + i;
+        const isDone = localStorage.getItem(cardKey) === '1';
+        if (isDone) doneCount++;
+        const imgNum = String(((seed + activeDev * 5 + i) % 20) + 1).padStart(2, '0');
+        const imgUrl = '../images/guta_fnb_' + imgNum + '.jpg';
+
+        cards.push(`
+          <div class="card ${isDone ? 'done' : ''}">
+            <div class="card-head">
+              <span class="badge ${store.region === 'KV1' ? 'kv1' : ''}">Nhóm ${i + 1}/8 • ${store.region} • ${store.district}</span>
+              <span style="font-size:12px;color:#64748b;font-weight:600;">📍 ${store.address}</span>
+            </div>
+            <div class="group-title">${gObj.name}</div>
+            <div class="group-url">${gObj.url}</div>
+            <textarea class="post-edit" id="txt_${i}">${postText}</textarea>
+            <div class="actions">
+              <button class="btn btn-copy" onclick="copyText('txt_${i}', this)">📋 Copy Chữ</button>
+              <a class="btn btn-open" href="${gObj.url}" target="_blank">🔗 Mở Nhóm</a>
+              <button class="btn btn-done" onclick="toggleDone('${cardKey}')">${isDone ? '✅ Đã xong' : '☑️ Đánh dấu xong'}</button>
+            </div>
+            <div class="sub-link">
+              <span>Có thể sửa chữ trực tiếp ở ô trên trước khi Copy</span>
+              <a href="${imgUrl}" target="_blank">🖼️ Xem/Lưu ảnh gợi ý #${imgNum}</a>
+            </div>
+          </div>
+        `);
+      }
+
+      document.getElementById('dateLabel').textContent = `📅 ${dev.name} • Đã xong ${doneCount}/8 nhóm`;
+      document.getElementById('progressBar').style.width = Math.round((doneCount / 8) * 100) + '%';
+
+      const cmtStore = devStores[seed % devStores.length];
+      cards.push(`
+        <div class="card" style="border-color:#7c3aed;">
+          <div class="card-head">
+            <span class="badge" style="background:#f5f3ff;color:#6d28d9;border-color:#ddd6fe;">💬 Mẫu Comment mời người đang tìm việc</span>
+          </div>
+          <textarea class="post-edit" style="min-height:95px;" id="txt_cmt">${pickCommentReply(cmtStore)}</textarea>
+          <div class="actions">
+            <button class="btn btn-copy" style="background:#7c3aed;" onclick="copyText('txt_cmt', this)">📋 Copy Câu Trả Lời</button>
+          </div>
+        </div>
+      `);
+
+      document.getElementById('cardsContainer').innerHTML = cards.join('');
     }
 
     document.querySelectorAll('.tab-btn').forEach(btn => {
