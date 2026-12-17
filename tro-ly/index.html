@@ -3,237 +3,524 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trợ Lý Tuyển Dụng GUTA — 4 Thiết Bị</title>
+  <title>Trợ Lý Tuyển Dụng GUTA — 103 Cửa Hàng</title>
   <style>
-    :root { --bg: #f1f5f9; --card: #ffffff; --ink: #0f172a; --muted: #64748b; --line: #e2e8f0; --brand: #1d4ed8; --brand-dark: #1e3a8a; --ok: #059669; }
+    :root {
+      --side: #112d21; --side-hover: #1b4332; --side-active: #275842; --lime: #d9f99d;
+      --bg: #f3f7f4; --card: #ffffff; --ink: #0f2419; --muted: #5b7065; --line: #dce6df;
+      --green: #143326; --wait-bg: #fef3c7; --wait-ink: #92400e; --done-bg: #dcfce7; --done-ink: #166534;
+    }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); }
-    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; padding: 18px 16px 14px; text-align: center; }
-    .hero h1 { margin: 0; font-size: 18px; letter-spacing: -0.2px; }
-    .hero p { margin: 5px 0 0; font-size: 12px; color: #cbd5e1; }
-    .tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 12px; max-width: 740px; margin: 0 auto; }
-    .tab-btn { padding: 11px 10px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: #334155; font-weight: 700; font-size: 13px; cursor: pointer; box-shadow: 0 1px 3px rgba(15,23,42,0.05); transition: all 0.15s; }
-    .tab-btn.active { background: var(--brand); color: #fff; border-color: var(--brand); box-shadow: 0 4px 12px rgba(29,78,216,0.25); }
-    .wrap { max-width: 740px; margin: 0 auto; padding: 0 12px 48px; }
-    .progress-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(15,23,42,0.04); }
-    .progress-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
-    .bar-bg { height: 8px; background: #e2e8f0; border-radius: 99px; overflow: hidden; margin-top: 8px; }
-    .bar-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #10b981); transition: width 0.25s; }
-    .btn-refresh { padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; cursor: pointer; font-size: 12px; font-weight: 600; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 15px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(15,23,42,0.05); }
-    .card.done { opacity: 0.58; border-color: #10b981; background: #f8fafc; }
-    .card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
-    .badge { display: inline-block; padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 700; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
-    .badge.kv1 { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
-    .group-title { font-size: 15px; font-weight: 700; color: #0f172a; margin: 2px 0; }
-    .group-url { font-size: 11px; color: var(--muted); word-break: break-all; margin-bottom: 8px; }
-    .post-edit { width: 100%; min-height: 155px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 11px; font-family: inherit; font-size: 13.5px; line-height: 1.55; color: #0f172a; resize: vertical; }
-    .post-edit:focus { outline: 2px solid #93c5fd; background: #fff; }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
-    .btn { flex: 1; min-width: 110px; padding: 11px 10px; border-radius: 10px; border: none; font-weight: 700; font-size: 13px; cursor: pointer; text-align: center; text-decoration: none; transition: transform 0.08s; }
-    .btn:active { transform: scale(0.98); }
-    .btn-copy { background: #2563eb; color: #fff; }
-    .btn-open { background: #059669; color: #fff; }
-    .btn-done { background: #e2e8f0; color: #334155; }
-    .card.done .btn-done { background: #10b981; color: #fff; }
-    .sub-link { font-size: 11.5px; color: #64748b; margin-top: 8px; display: flex; justify-content: space-between; align-items: center; }
-    .sub-link a { color: #2563eb; text-decoration: none; font-weight: 600; }
+
+    /* Lock screen */
+    .lock-wrap { position: fixed; inset: 0; background: linear-gradient(135deg, #0d241a, #1b4332); display: flex; align-items: center; justify-content: center; z-index: 9999; padding: 16px; }
+    .lock-card { background: #fff; border-radius: 16px; padding: 28px 24px; max-width: 380px; width: 100%; text-align: center; box-shadow: 0 20px 45px rgba(0,0,0,0.3); }
+    .lock-logo { width: 48px; height: 48px; border-radius: 12px; background: var(--lime); color: var(--side); font-weight: 900; font-size: 22px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 10px; }
+    .lock-card h2 { margin: 4px 0 6px; font-size: 18px; }
+    .lock-card p { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+    .lock-card input { width: 100%; padding: 11px 12px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 14px; margin-bottom: 10px; }
+    .lock-card button { width: 100%; padding: 11px; border: none; border-radius: 10px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; cursor: pointer; }
+    .lock-err { color: #dc2626; font-size: 12px; margin-top: 8px; min-height: 16px; }
+
+    /* Main layout */
+    .layout { display: grid; grid-template-columns: 300px 1fr; min-height: 100vh; }
+    body.store-only .layout { grid-template-columns: 1fr; }
+    body.store-only .sidebar, body.store-only .admin-only { display: none !important; }
+    body.store-only .main { max-width: 960px; margin: 0 auto; width: 100%; }
+    .store-only-brand { display: none; align-items: center; gap: 10px; }
+    body.store-only .store-only-brand { display: flex; }
+    body.store-only .breadcrumb { display: none; }
+    .sidebar { background: var(--side); color: #e2ede6; display: flex; flex-direction: column; height: 100vh; position: sticky; top: 0; }
+    .brand { display: flex; align-items: center; gap: 10px; padding: 16px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .brand-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--lime); color: var(--side); font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
+    .brand-name { font-weight: 800; font-size: 14px; letter-spacing: 0.3px; }
+    .brand-sub { font-size: 11px; color: #9ab5a6; }
+
+    .side-controls { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .side-label { font-size: 10px; font-weight: 700; color: #8fb09e; text-transform: uppercase; letter-spacing: 0.5px; margin: 8px 0 5px; display: block; }
+    .side-input, .side-select { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.14); background: rgba(255,255,255,0.07); color: #fff; font-size: 13px; }
+    .side-select option { background: #143326; color: #fff; }
+    .store-list { flex: 1; overflow-y: auto; padding: 8px; }
+    .store-item { padding: 10px 11px; border-radius: 10px; cursor: pointer; margin-bottom: 4px; border: 1px solid transparent; transition: background 0.12s; }
+    .store-item:hover { background: var(--side-hover); }
+    .store-item.active { background: var(--side-active); border-color: rgba(217,249,157,0.35); }
+    .store-item-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-weight: 700; font-size: 13px; color: #fff; }
+    .store-item-sub { font-size: 11px; color: #9ab5a6; margin-top: 2px; display: flex; justify-content: space-between; }
+    .pill-mini { font-size: 10px; padding: 1px 6px; border-radius: 99px; background: rgba(255,255,255,0.12); color: #d9f99d; }
+    .side-foot { padding: 10px 14px; font-size: 11px; color: #8fb09e; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; }
+
+    /* Main content */
+    .main { padding: 18px 24px 48px; max-width: 1060px; width: 100%; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .breadcrumb { font-size: 12.5px; color: var(--muted); }
+    .top-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .ctrl-pill { display: inline-flex; align-items: center; gap: 6px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 5px 10px; font-size: 12.5px; }
+    .ctrl-pill select, .ctrl-pill input { border: none; background: transparent; font-size: 12.5px; font-weight: 700; color: var(--ink); outline: none; max-width: 135px; }
+    .btn-top { padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .btn-top.primary { background: var(--green); color: #fff; border-color: var(--green); }
+
+    .store-title { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.4px; }
+    .store-meta { margin: 4px 0 14px; font-size: 13px; color: var(--muted); }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
+    .stat-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 13px 16px; }
+    .stat-card.green { background: #e8f3eb; border-color: #cce3d3; }
+    .stat-lbl { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .stat-val { font-size: 24px; font-weight: 800; margin-top: 2px; color: var(--ink); }
+
+    .section-title { margin: 18px 0 3px; font-size: 16px; font-weight: 800; }
+    .section-sub { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
+
+    .group-row { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .group-left { display: flex; align-items: flex-start; gap: 10px; flex: 1; min-width: 240px; }
+    .status-badge { padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 700; white-space: nowrap; margin-top: 2px; }
+    .status-badge.wait { background: var(--wait-bg); color: var(--wait-ink); }
+    .status-badge.done { background: var(--done-bg); color: var(--done-ink); }
+    .group-name { font-weight: 700; font-size: 14px; color: var(--ink); }
+    .group-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .group-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .gbtn { padding: 7px 11px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--ink); font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+    .gbtn:hover { background: #f1f5f9; }
+    .gbtn.dark { background: var(--green); color: #fff; border-color: var(--green); }
+    .gbtn.dark:hover { background: #1c4735; }
+    .gbtn.undo { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
+
+    .guide-box { background: #e8f3eb; border: 1px solid #cce3d3; border-radius: 12px; padding: 12px 15px; margin-top: 16px; font-size: 12.5px; color: #1b4332; }
+    .preview-box { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 13px; margin-top: 12px; }
+    .preview-box textarea { width: 100%; min-height: 115px; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; font-family: inherit; font-size: 13px; line-height: 1.5; margin-top: 6px; }
+
+    /* Modal Tổng quan */
+    .modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: none; align-items: center; justify-content: center; z-index: 9000; padding: 16px; }
+    .modal-bg.open { display: flex; }
+    .modal-card { background: #fff; border-radius: 16px; max-width: 780px; width: 100%; max-height: 86vh; overflow-y: auto; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); }
+    th { background: #f8fafc; font-weight: 700; }
+
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { height: auto; position: relative; max-height: 360px; }
+      .main { padding: 14px; }
+      .stats-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    }
   </style>
 </head>
 <body>
-  <div class="hero">
-    <h1>☕ TRỢ LÝ TUYỂN DỤNG GUTA — 4 THIẾT BỊ</h1>
-    <p>Tin chữ chuẩn chỉnh • Văn phong người thật • 8 nhóm giá trị nhất / máy</p>
-  </div>
 
-  <div class="tabs">
-    <button class="tab-btn active" data-dev="0">📱 Máy 1: KV1 (Q.1 – Q.3)</button>
-    <button class="tab-btn" data-dev="1">📱 Máy 2: Bình Thạnh – PN</button>
-    <button class="tab-btn" data-dev="2">📱 Máy 3: Tân Bình – GV</button>
-    <button class="tab-btn" data-dev="3">📱 Máy 4: Thủ Đức – Q.7 – BT</button>
-  </div>
-
-  <div class="wrap">
-    <div class="progress-card">
-      <div class="progress-top">
-        <span id="dateLabel"></span>
-        <button class="btn-refresh" onclick="shuffleSeed()">🔄 Đổi bộ quán & mẫu mới</button>
-      </div>
-      <div class="bar-bg"><div class="bar-fill" id="progressBar" style="width:0%"></div></div>
+  <!-- MÀN HÌNH BẢO MẬT -->
+  <div id="lockScreen" class="lock-wrap">
+    <div class="lock-card">
+      <div class="lock-logo">G</div>
+      <h2>Trợ Lý Tuyển Dụng GUTA</h2>
+      <p>Khu vực nội bộ quản lý 103 cửa hàng & người đăng tin</p>
+      <input type="password" id="pwdInput" placeholder="Nhập mật khẩu truy cập..." autofocus>
+      <button onclick="unlockApp()">MỞ KHÓA TRỢ LÝ</button>
+      <div id="pwdErr" class="lock-err"></div>
     </div>
+  </div>
 
-    <div id="cardsContainer"></div>
+  <!-- GIAO DIỆN CHÍNH -->
+  <div class="layout" id="appLayout" style="display:none;">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">G</div>
+        <div>
+          <div class="brand-name">GUTA CAFÉ</div>
+          <div class="brand-sub">Trợ lý tuyển dụng • 103 quán</div>
+        </div>
+      </div>
+
+      <div class="side-controls">
+        <span class="side-label">Chọn cửa hàng</span>
+        <input type="text" id="searchInput" class="side-input" placeholder="🔍 Tìm theo tên hoặc địa chỉ...">
+        <span class="side-label">OM / AOM phụ trách</span>
+        <select id="omFilter" class="side-select">
+          <option value="">Tất cả 7 cụm (103 quán)</option>
+        </select>
+      </div>
+
+      <div class="store-list" id="storeList"></div>
+
+      <div class="side-foot">
+        <span>Trạng thái theo từng cửa hàng</span>
+        <span id="batchLabelFoot"></span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div class="store-only-brand">
+          <div class="brand-mark" style="width:30px;height:30px;font-size:15px;">G</div>
+          <div>
+            <div style="font-weight:800;font-size:13px;color:var(--green);">GUTA CAFÉ</div>
+            <div style="font-size:11px;color:var(--muted);">Bảng đăng tin cửa hàng</div>
+          </div>
+        </div>
+        <div class="breadcrumb" id="breadcrumb">Tuyển dụng / Đăng tin theo cửa hàng</div>
+        <div class="top-actions">
+          <div class="ctrl-pill">
+            <span>👤 Người đăng:</span>
+            <input type="text" id="posterNameInput" value="Duy Văn" placeholder="Tên người đăng...">
+          </div>
+          <div class="ctrl-pill admin-only">
+            <span>📅 Đợt:</span>
+            <select id="batchSelect"></select>
+          </div>
+          <button class="btn-top admin-only" onclick="copyStoreLink(this)">🔗 Copy link riêng quán này</button>
+          <button class="btn-top admin-only" onclick="createNewBatch()">+ Đợt mới</button>
+          <button class="btn-top primary admin-only" onclick="openOverview()">📊 Tổng quan đăng tin</button>
+        </div>
+      </div>
+
+      <h1 class="store-title" id="storeTitle">—</h1>
+      <div class="store-meta" id="storeMeta">—</div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-lbl">Nhóm được gán</div>
+          <div class="stat-val" id="statAssigned">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-lbl">Chưa đăng</div>
+          <div class="stat-val" id="statPending">0</div>
+        </div>
+        <div class="stat-card green">
+          <div class="stat-lbl">Đã đăng</div>
+          <div class="stat-val" id="statDone">0</div>
+        </div>
+      </div>
+
+      <h3 class="section-title">Nhóm gần cửa hàng</h3>
+      <p class="section-sub">Các nhóm địa phương tự động gán theo Quận của cửa hàng này.</p>
+      <div id="localGroupsList"></div>
+
+      <h3 class="section-title">Nhóm F&B chung</h3>
+      <p class="section-sub">Các nhóm ngành F&B chung — trạng thái được theo dõi riêng cho từng cửa hàng.</p>
+      <div id="fnbGroupsList"></div>
+
+      <div class="preview-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <b>📝 Tin tuyển chuẩn của quán đang chọn (có thể sửa nhanh trước khi sao chép)</b>
+          <button class="gbtn dark" onclick="copyCurrentPost(this)">📋 Sao chép tin này</button>
+        </div>
+        <textarea id="postTemplateBox"></textarea>
+      </div>
+
+      <div class="guide-box">
+        <b>Cách đăng:</b> Chọn <b>Người đăng</b> trên góc phải → <b>Sao chép tin</b> và <b>Tải ảnh</b> → <b>Mở nhóm ↗</b> để tự đăng trên Facebook → Quay lại bấm <b>Đánh dấu đã đăng</b>.
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL TỔNG QUAN AI ĐĂNG & CỬA HÀNG NÀO ĐĂNG -->
+  <div class="modal-bg" id="overviewModal">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;">📊 Tổng Quan Người Đăng & Cửa Hàng (<span id="ovBatchName"></span>)</h3>
+        <button class="btn-top" onclick="closeOverview()">✕ Đóng</button>
+      </div>
+      <div id="overviewBody" style="margin-top:12px;"></div>
+    </div>
   </div>
 
   <script>
-    const STORES = [{"code":"029.102CQ","address":"102 Cống Quỳnh","ward":"Bến Thành","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"035.136BTX","address":"136 Bùi Thị Xuân","ward":"Bến Thành","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"089.66PDC","address":"66 Phó Đức Chính","ward":"Bến Thành","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"056.186NCT","address":"186 Nguyễn Cư Trinh","ward":"Cầu Ông Lãnh","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"013.5HTK","address":"5 Huỳnh Thúc Kháng","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"054.89ND","address":"85 Nguyễn Du","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"023.2A4ATDT","address":"2A Tôn Đức Thắng","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"048.27NBK","address":"27 Nguyễn Bỉnh Khiêm","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"060.4C NTMK","address":"4C Nguyễn Thị Minh Khai","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"042.17NTMK","address":"17bis Nguyễn Thị Minh Khai","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"088.45NBK","address":"45 Nguyễn Bỉnh Khiêm","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"001.146NVT","address":"146 Nguyễn Văn Thủ","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"064.80TQK","address":"80 Trần Quang Khải","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"078.167DBP","address":"167 Điện Biên Phủ","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"079.76VTS","address":"76 Võ Thị Sáu","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"092.116C NĐC","address":"116C Nguyễn Đình Chiểu","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"002.98NDC","address":"98 Nguyễn Đình Chiểu","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"097.173HBT","address":"173 Hai Bà Trưng","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"031.126NTMK","address":"126 Nguyễn Thị Minh Khai","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"077.NVSLQĐ","address":"GUTA KIOSK - Lê Quý Đôn","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"045.206PT","address":"206 Pasteur","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"043.100NTMK","address":"100 Nguyễn Thị Minh Khai","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"016.41TCV","address":"41 Trần Cao Vân","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"044.58TQT","address":"58C Trần Quốc Thảo","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"057.99NDC","address":"99 Nguyễn Đình Chiểu","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"061.58CMT8","address":"58 Cách Mạng Tháng Tám","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"085.107H TĐ","address":"107H Trương Định","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"101.58VVT","address":"58 Võ Văn Tần","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"005.59PNT","address":"59 Phạm Ngọc Thạch","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"041.08BHTQ","address":"08 Bà Huyện Thanh Quan","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"084.290C NKKN","address":"290 Nam Kỳ Khởi Nghĩa","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"025.139LCT","address":"139 Lý Chính Thắng","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"090.BXMT","address":"395 Bến Xe Miền Tây","ward":"An Lạc","district":"Bình Tân","region":"KV1","pay_range":"24.000 – 26.000đ/giờ"},{"code":"052.63TNT","address":"71 Trần Nhân Tôn","ward":"An Đông","district":"Quận 5","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"098.CC DRH","address":"Dreamhome Gò Vấp","ward":"An Hội Tây","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"099.4DS65 TD","address":"Thảo Điền","ward":"An Khánh","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"046.104XT","address":"104 Xuân Thuỷ","ward":"An Khánh","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"012.2-4DS2","address":"2-4 Đường Số 2","ward":"An Lạc","district":"Bình Tân","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"015.102BC2","address":"102 Bàu Cát 2","ward":"Bảy Hiền","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"062.158CH","address":"158 Cộng Hoà","ward":"Bảy Hiền","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"087.105CH","address":"105 Cộng Hòa","ward":"Bảy Hiền","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"014.41 HHT","address":"41 Hoàng Hoa Thám","ward":"Bình Lợi Trung","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"104.286NX","address":"286 Nguyễn Xí","ward":"Bình Thạnh","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"096.205A NX","address":"205 Nguyễn Xí","ward":"Bình Thạnh","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"020.102NX","address":"102 Nguyễn Xí","ward":"Bình Thạnh","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"026.138THL","address":"138 Trần Huy Liệu","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"030.40HPG","address":"40 Hoa Phượng","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"032.30HP","address":"30 Hoa Phượng","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"105.462PXL","address":"462 Phan Xích Long","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"021.82HVB","address":"82 Huỳnh Văn Bánh","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"051.43HVH","address":"43D Hồ Văn Huê","ward":"Đức Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"303.111A NTT","address":"Express 111A Nguyễn Trọng Tuyển","ward":"Đức Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"066.211DBP","address":"193 Điện Biên Phủ","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"040.155DBP","address":"155 Điện Biên Phủ","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"024.32B PDL","address":"32 Phan Đăng Lưu","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"039.91LVD GD","address":"91 Lê Văn Duyệt","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"073.121HHT","address":"121 Hoàng Hoa Thám","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"093.18NCV","address":"18 Nguyễn Cư Vân","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"033.428PVT","address":"428 Phan Văn Trị","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"008.1BNKM","address":"1B Nguyễn Kiệm","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"103.749NK","address":"749 Nguyễn Kiệm","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"004.30PVD","address":"30 Phạm Văn Đồng","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"050.618LHP","address":"618 Lê Hồng Phong","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"072.581SVH","address":"581 Sư Vạn Hạnh","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"010.286THT","address":"286 Tô Hiến Thành","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"095.285CMT8","address":"Viettel Tower (285 CMT8)","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"305.607CMT8","address":"Express 607 CMT8","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"006.271NTT","address":"271 Nguyễn Trọng Tuyển","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"067.29HVB","address":"29 Huỳnh Văn Bánh","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"082.2TQD","address":"02 Trương Quốc Dung","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"302.139THL","address":"Express 139B Trần Huy Liệu","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"038.40ABC","address":"40 Ấp Bắc","ward":"Tân Bình","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"034.SBS PM","address":"Saigon Business School","ward":"Tân Mỹ","district":"Quận 7","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"075.60A TS","address":"60A Trường Sơn","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"009.40LS","address":"40 Lam Sơn","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"058.111BD","address":"111 Bạch Đằng","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"053.32BD","address":"32 Bạch Đằng","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"022.2DVS","address":"2 Đặng Văn Sâm","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"091.19BBG","address":"19 Ba Gia","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"071.54UT","address":"54 Út Tịch","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"003.NVSLB","address":"649 Hoàng Văn Thụ","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"069.07TL","address":"07 Thăng Long","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"074.NVSHG","address":"GUTA KIOSK Hậu Giang","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"080.66PQ","address":"66 Phổ Quang","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"065.D1 KCXTT","address":"TTC Quận 7 (KCX Tân Thuận)","ward":"Tân Thuận","district":"Quận 7","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"049.KCXTT","address":"Renesas (KCX Tân Thuận)","ward":"Tân Thuận","district":"Quận 7","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"028.579DBP","address":"579 Điện Biên Phủ","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"018.02D1","address":"2 Đường D1","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"036.655DBP","address":"655 Điện Biên Phủ","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"076.135NHC","address":"135 Nguyễn Hữu Cảnh","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"017.520DBP","address":"520 Điện Biên Phủ","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"094.133C CD","address":"133C Chương Dương","ward":"Thủ Đức","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"027.981HS","address":"981 Hoàng Sa","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"055.658CMT8","address":"658 Cách Mạng Tháng Tám","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"019.NVSHS","address":"Kiosk 1115 Hoàng Sa","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"301.873HS","address":"Express 873 Hoàng Sa","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"059.599DBP","address":"599 Điện Biên Phủ","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"011.549DBP","address":"549 Điện Biên Phủ","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"007.457NDC","address":"457 Nguyễn Đình Chiểu","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"081.248VVT","address":"248 Võ Văn Tần","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"306.115CTQT","address":"Express 115C Trần Quốc Thảo","ward":"Xuân Hòa","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"},{"code":"304.54SH","address":"Express 54 Song Hành","ward":"Thảo Điền","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ"}];
-    const TOP_GROUPS = [{"url":"https://www.facebook.com/groups/tuyendungvnvp/","name":"Tuyển Dụng Pha Chế, Phục Vụ Quán Cafe, Nhà Hàng (293K TV)"},{"url":"https://www.facebook.com/groups/334310929360294/","name":"Tuyển Dụng Nhân Viên Quán Cà Phê TP.HCM (146K TV)"},{"url":"https://www.facebook.com/groups/434958076143639/","name":"Hội Tìm Việc & Tuyển Pha Chế Cafe Trà Sữa TPHCM (101K TV)"},{"url":"https://www.facebook.com/groups/tuyendungphachephucvu/","name":"Tuyển Dụng Pha Chế Phục Vụ Tại Sài Gòn (66K TV)"},{"url":"https://www.facebook.com/groups/vieclamfnbhochiminh/","name":"Tuyển Dụng Việc Làm Pha Chế Phục Vụ TP.HCM F&B (40K TV)"},{"url":"https://www.facebook.com/groups/viecllam003/","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM"},{"url":"https://www.facebook.com/groups/timvieclamoquanbinhtan/","name":"Tìm Việc Làm Ở Quận Bình Tân (Gần BXMT)"},{"url":"https://www.facebook.com/groups/binhtan.vieclam.club/","name":"Việc Làm Bình Tân - TP.HCM"},{"url":"https://www.facebook.com/groups/timviecquanbinhthanh/","name":"Tìm Việc Làm Ở Quận Bình Thạnh - Thủ Đức"},{"url":"https://www.facebook.com/groups/440808332032742/","name":"Việc Làm Bình Thạnh"},{"url":"https://www.facebook.com/groups/335953769190201/","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp TP.HCM"},{"url":"https://www.facebook.com/groups/1156825864966066/","name":"Việc Làm Nhà Hàng: Phục Vụ, Thu Ngân (78K TV)"},{"url":"https://www.facebook.com/groups/1467470503966081/","name":"Việc Làm Cho Quán Cafe / Trà Sữa TP.HCM"},{"url":"https://www.facebook.com/groups/tuyendungvieclamphachephucvuquannhahang/","name":"Tuyển Dụng Pha Chế Phục Vụ Quán Nhà Hàng"},{"url":"https://www.facebook.com/groups/1504588853038755/","name":"Việc Làm Ngành F&B"},{"url":"https://www.facebook.com/groups/155643008442676/","name":"F&B Job - Việc Làm Nhà Hàng, Khách Sạn, Bar, Cafe"},{"url":"https://www.facebook.com/groups/timviecquangovap/","name":"Tìm Việc Quận Gò Vấp"},{"url":"https://www.facebook.com/groups/435608519218510/","name":"Việc Làm Thêm Sinh Viên Quận Gò Vấp"},{"url":"https://www.facebook.com/groups/757756271225806/","name":"Việc Làm Thêm Sinh Viên Gò Vấp (Cộng Đồng)"},{"url":"https://www.facebook.com/groups/vieclamsvtanphu/","name":"Việc Làm Sinh Viên Tân Phú - Tân Bình"},{"url":"https://www.facebook.com/groups/tuyendungphache/","name":"Tuyển Dụng Pha Chế"},{"url":"https://www.facebook.com/groups/tuyendungphachephucvutaisaigon/","name":"Tuyển Dụng Pha Chế Phục Vụ Tại Sài Gòn"},{"url":"https://www.facebook.com/groups/tuyendungphachephucvuhcm/","name":"Tuyển Dụng Pha Chế Phục Vụ HCM"},{"url":"https://www.facebook.com/groups/vieclamsalehcm/","name":"Tuyển Dụng Nhân Viên Bán Hàng Part-time/Full-time HCM (59K TV)"},{"url":"https://www.facebook.com/groups/timviecquan78/","name":"Tìm Việc Quận 7 - Quận 8"},{"url":"https://www.facebook.com/groups/1482977585954810/","name":"Tuyển Dụng Việc Làm Nhà Hàng - Khách Sạn - Bar - Cafe"},{"url":"https://www.facebook.com/groups/2620134991498741/","name":"Tuyển Dụng Việc Làm Nhà Hàng - Bar - Cafe"},{"url":"https://www.facebook.com/groups/794890998711172/","name":"Việc Làm Pha Chế - Barista"},{"url":"https://www.facebook.com/groups/186119018555153/","name":"Tuyển Dụng Pha Chế / Barista / Phục Vụ F&B TP.HCM"},{"url":"https://www.facebook.com/groups/436938412266381/","name":"Việc Làm Part-Time/Full-Time Cho Sinh Viên TP.HCM"},{"url":"https://www.facebook.com/groups/487937494715847/","name":"Việc Làm Sinh Viên TP.HCM"},{"url":"https://www.facebook.com/groups/1491956897968080/","name":"Tuyển Dụng Phục Vụ Nhà Hàng Tại TP.HCM (24K TV)"}];
+    const STORES = [{"code":"029.102CQ","address":"102 Cống Quỳnh","ward":"Bến Thành","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lê Ngọc Bảo Trân"},{"code":"035.136BTX","address":"136 Bùi Thị Xuân","ward":"Bến Thành","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lê Ngọc Bảo Trân"},{"code":"089.66PDC","address":"66 Phó Đức Chính","ward":"Bến Thành","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"056.186NCT","address":"186 Nguyễn Cư Trinh","ward":"Cầu Ông Lãnh","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lê Ngọc Bảo Trân"},{"code":"013.5HTK","address":"5 Huỳnh Thúc Kháng","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"054.89ND","address":"85 Nguyễn Du","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"023.2A4ATDT","address":"2A Tôn Đức Thắng","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"048.27NBK","address":"27 Nguyễn Bỉnh Khiêm","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Cao Thanh Hằng"},{"code":"060.4C NTMK","address":"4C Nguyễn Thị Minh Khai","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Cao Thanh Hằng"},{"code":"042.17NTMK","address":"17bis Nguyễn Thị Minh Khai","ward":"Sài Gòn","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Cao Thanh Hằng"},{"code":"088.45NBK","address":"45 Nguyễn Bỉnh Khiêm","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"001.146NVT","address":"146 Nguyễn Văn Thủ","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Cao Thanh Trầm"},{"code":"064.80TQK","address":"80 Trần Quang Khải","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"078.167DBP","address":"167 Điện Biên Phủ","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"079.76VTS","address":"76 Võ Thị Sáu","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"092.116C NĐC","address":"116C Nguyễn Đình Chiểu","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"002.98NDC","address":"98 Nguyễn Đình Chiểu","ward":"Tân Định","district":"Quận 1","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Cao Thanh Trầm"},{"code":"097.173HBT","address":"173 Hai Bà Trưng","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Hoàng Thị Mỹ Hạnh","am":"Hoàng Thị Mỹ Hạnh"},{"code":"031.126NTMK","address":"126 Nguyễn Thị Minh Khai","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"077.NVSLQĐ","address":"GUTA KIOSK - Lê Quý Đôn","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"045.206PT","address":"206 Pasteur","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"043.100NTMK","address":"100 Nguyễn Thị Minh Khai","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Hoàng Thị Mỹ Hạnh","am":"Hoàng Thị Mỹ Hạnh"},{"code":"016.41TCV","address":"41 Trần Cao Vân","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Hoàng Thị Mỹ Hạnh","am":"Hoàng Thị Mỹ Hạnh"},{"code":"044.58TQT","address":"58C Trần Quốc Thảo","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"057.99NDC","address":"99 Nguyễn Đình Chiểu","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"061.58CMT8","address":"58 Cách Mạng Tháng Tám","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Nguyễn Thị Ngọc Diễm"},{"code":"085.107H TĐ","address":"107H Trương Định","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Nguyễn Thị Ngọc Diễm"},{"code":"101.58VVT","address":"58 Võ Văn Tần","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Nguyễn Thị Ngọc Diễm"},{"code":"005.59PNT","address":"59 Phạm Ngọc Thạch","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Cao Thanh Hằng"},{"code":"041.08BHTQ","address":"08 Bà Huyện Thanh Quan","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"084.290C NKKN","address":"290 Nam Kỳ Khởi Nghĩa","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"025.139LCT","address":"139 Lý Chính Thắng","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"090.BXMT","address":"395 Bến Xe Miền Tây","ward":"An Lạc","district":"Bình Tân","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Nguyễn Thị Ngọc Diễm"},{"code":"052.63TNT","address":"71 Trần Nhân Tôn","ward":"An Đông","district":"Quận 5","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"098.CC DRH","address":"Dreamhome Gò Vấp","ward":"An Hội Tây","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Trần Mạnh Tuấn"},{"code":"099.4DS65 TD","address":"Thảo Điền","ward":"An Khánh","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Mai Minh Anh"},{"code":"046.104XT","address":"104 Xuân Thuỷ","ward":"An Khánh","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Mai Minh Anh"},{"code":"012.2-4DS2","address":"2-4 Đường Số 2","ward":"An Lạc","district":"Bình Tân","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Nguyễn Thị Ngọc Diễm"},{"code":"015.102BC2","address":"102 Bàu Cát 2","ward":"Bảy Hiền","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"062.158CH","address":"158 Cộng Hoà","ward":"Bảy Hiền","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"087.105CH","address":"105 Cộng Hòa","ward":"Bảy Hiền","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"014.41 HHT","address":"41 Hoàng Hoa Thám","ward":"Bình Lợi Trung","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"104.286NX","address":"286 Nguyễn Xí","ward":"Bình Thạnh","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"096.205A NX","address":"205 Nguyễn Xí","ward":"Bình Thạnh","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"020.102NX","address":"102 Nguyễn Xí","ward":"Bình Thạnh","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"026.138THL","address":"138 Trần Huy Liệu","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Huỳnh Thái Dương"},{"code":"030.40HPG","address":"40 Hoa Phượng","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Nguyễn Thanh Hoài"},{"code":"032.30HP","address":"30 Hoa Phượng","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Nguyễn Thanh Hoài"},{"code":"105.462PXL","address":"462 Phan Xích Long","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Nguyễn Thanh Hoài"},{"code":"021.82HVB","address":"82 Huỳnh Văn Bánh","ward":"Cầu Kiệu","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Cao Thanh Hằng"},{"code":"051.43HVH","address":"43D Hồ Văn Huê","ward":"Đức Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Huỳnh Thái Dương"},{"code":"303.111A NTT","address":"Express 111A Nguyễn Trọng Tuyển","ward":"Đức Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"Phụ trách Express Lê Văn Thành","am":"Lê Văn Thành"},{"code":"066.211DBP","address":"193 Điện Biên Phủ","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Mai Minh Anh"},{"code":"040.155DBP","address":"155 Điện Biên Phủ","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Mai Minh Anh"},{"code":"024.32B PDL","address":"32 Phan Đăng Lưu","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Trần Mạnh Tuấn"},{"code":"039.91LVD GD","address":"91 Lê Văn Duyệt","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Nguyễn Thanh Hoài"},{"code":"073.121HHT","address":"121 Hoàng Hoa Thám","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Trần Mạnh Tuấn"},{"code":"093.18NCV","address":"18 Nguyễn Cư Vân","ward":"Gia Định","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"033.428PVT","address":"428 Phan Văn Trị","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Huỳnh Thái Dương"},{"code":"008.1BNKM","address":"1B Nguyễn Kiệm","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Trần Mạnh Tuấn"},{"code":"103.749NK","address":"749 Nguyễn Kiệm","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Trần Mạnh Tuấn"},{"code":"004.30PVD","address":"30 Phạm Văn Đồng","ward":"Hạnh Thông","district":"Gò Vấp","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Trần Mạnh Tuấn"},{"code":"050.618LHP","address":"618 Lê Hồng Phong","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"072.581SVH","address":"581 Sư Vạn Hạnh","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"010.286THT","address":"286 Tô Hiến Thành","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"095.285CMT8","address":"Viettel Tower (285 CMT8)","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Nguyễn Thị Ngọc Diễm"},{"code":"305.607CMT8","address":"Express 607 CMT8","ward":"Hòa Hưng","district":"Quận 10","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"Phụ trách Express Lê Văn Thành","am":"Lê Văn Thành"},{"code":"006.271NTT","address":"271 Nguyễn Trọng Tuyển","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"067.29HVB","address":"29 Huỳnh Văn Bánh","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Cao Thanh Hằng"},{"code":"082.2TQD","address":"02 Trương Quốc Dung","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Huỳnh Thái Dương"},{"code":"302.139THL","address":"Express 139B Trần Huy Liệu","ward":"Phú Nhuận","district":"Phú Nhuận","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"Phụ trách Express Lê Văn Thành","am":"Lê Văn Thành"},{"code":"038.40ABC","address":"40 Ấp Bắc","ward":"Tân Bình","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"034.SBS PM","address":"Saigon Business School","ward":"Tân Mỹ","district":"Quận 7","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"075.60A TS","address":"60A Trường Sơn","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Lâm Nguyễn"},{"code":"009.40LS","address":"40 Lam Sơn","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Lâm Nguyễn"},{"code":"058.111BD","address":"111 Bạch Đằng","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Lâm Nguyễn"},{"code":"053.32BD","address":"32 Bạch Đằng","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Lâm Nguyễn"},{"code":"022.2DVS","address":"2 Đặng Văn Sâm","ward":"Tân Sơn Hòa","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Phan Ngọc Hoài Vân"},{"code":"091.19BBG","address":"19 Ba Gia","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"071.54UT","address":"54 Út Tịch","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"003.NVSLB","address":"649 Hoàng Văn Thụ","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Đỗ Ngọc Nhân"},{"code":"069.07TL","address":"07 Thăng Long","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Lâm Nguyễn"},{"code":"074.NVSHG","address":"GUTA KIOSK Hậu Giang","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Lâm Nguyễn"},{"code":"080.66PQ","address":"66 Phổ Quang","ward":"Tân Sơn Nhất","district":"Tân Bình","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"OM Phan Ngọc Hoài Vân","am":"Nguyễn Huỳnh Thái Dương"},{"code":"065.D1 KCXTT","address":"TTC Quận 7 (KCX Tân Thuận)","ward":"Tân Thuận","district":"Quận 7","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"049.KCXTT","address":"Renesas (KCX Tân Thuận)","ward":"Tân Thuận","district":"Quận 7","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Đoàn Phạm Tùng Quân"},{"code":"028.579DBP","address":"579 Điện Biên Phủ","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Nguyễn Mai Minh Anh"},{"code":"018.02D1","address":"2 Đường D1","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"036.655DBP","address":"655 Điện Biên Phủ","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"076.135NHC","address":"135 Nguyễn Hữu Cảnh","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"017.520DBP","address":"520 Điện Biên Phủ","ward":"Thạnh Mỹ Tây","district":"Bình Thạnh","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lại Ngọc Hoàng Nguyên"},{"code":"094.133C CD","address":"133C Chương Dương","ward":"Thủ Đức","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"027.981HS","address":"981 Hoàng Sa","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"055.658CMT8","address":"658 Cách Mạng Tháng Tám","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"019.NVSHS","address":"Kiosk 1115 Hoàng Sa","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thị Ngọc Diễm","am":"Hoàng Huỳnh Anh Thư"},{"code":"301.873HS","address":"Express 873 Hoàng Sa","ward":"Nhiêu Lộc","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"Phụ trách Express Lê Văn Thành","am":"Lê Văn Thành"},{"code":"059.599DBP","address":"599 Điện Biên Phủ","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lê Ngọc Bảo Trân"},{"code":"011.549DBP","address":"549 Điện Biên Phủ","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Cao Thanh Trầm","am":"Lê Ngọc Bảo Trân"},{"code":"007.457NDC","address":"457 Nguyễn Đình Chiểu","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Từ Ngọc Thạch","am":"Từ Ngọc Thạch"},{"code":"081.248VVT","address":"248 Võ Văn Tần","ward":"Bàn Cờ","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"AOM Nguyễn Thanh Hoài","am":"Dương Công Phúc Lộc"},{"code":"306.115CTQT","address":"Express 115C Trần Quốc Thảo","ward":"Xuân Hòa","district":"Quận 3","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"Phụ trách Express Lê Văn Thành","am":"Lê Văn Thành"},{"code":"304.54SH","address":"Express 54 Song Hành","ward":"Thảo Điền","district":"Thủ Đức","region":"KV2","pay_range":"22.000 – 24.000đ/giờ","om":"Phụ trách Express Lê Văn Thành","am":"Trương Văn Vinh"},{"code":"CCG.100NTMK","address":"CƠM CHIÊN GIÒN - 100 Nguyễn Thị Minh Khai","ward":"Xuân Hòa","district":"Quận 3","region":"KV1","pay_range":"24.000 – 26.000đ/giờ","om":"AOM Hoàng Thị Mỹ Hạnh","am":"Hoàng Thị Mỹ Hạnh"}];
+    const FNB_COMMON_GROUPS = [{"id":"fnb_293k","name":"Tuyển Dụng Pha Chế, Phục Vụ Quán Cafe, Nhà Hàng (293K TV)","url":"https://www.facebook.com/groups/tuyendungvnvp/"},{"id":"fnb_146k","name":"Tuyển Dụng Nhân Viên Quán Cà Phê TP.HCM (146K TV)","url":"https://www.facebook.com/groups/334310929360294/"},{"id":"fnb_101k","name":"Hội Tìm Việc & Tuyển Pha Chế Cafe Trà Sữa TPHCM (101K TV)","url":"https://www.facebook.com/groups/434958076143639/"},{"id":"fnb_66k","name":"Tuyển Dụng Pha Chế Phục Vụ Tại Sài Gòn (66K TV)","url":"https://www.facebook.com/groups/tuyendungphachephucvu/"},{"id":"fnb_40k","name":"Tuyển Dụng Việc Làm Pha Chế Phục Vụ TP.HCM F&B (40K TV)","url":"https://www.facebook.com/groups/vieclamfnbhochiminh/"},{"id":"fnb_78k","name":"Việc Làm Nhà Hàng: Phục Vụ, Thu Ngân (78K TV)","url":"https://www.facebook.com/groups/1156825864966066/"},{"id":"fnb_cafe","name":"Việc Làm Cho Quán Cafe / Trà Sữa TP.HCM","url":"https://www.facebook.com/groups/1467470503966081/"},{"id":"fnb_59k","name":"Tuyển Dụng Nhân Viên Bán Hàng Part-time/Full-time HCM (59K TV)","url":"https://www.facebook.com/groups/vieclamsalehcm/"}];
+    const DISTRICT_GROUPS = {"Quận 1":[{"id":"q1_q3_q7","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"},{"id":"q1_tphcm","name":"Việc Làm Nhanh Tại TP.HCM (Trung tâm)","url":"https://www.facebook.com/groups/ViecLamNhanhTaiTPHCM/"},{"id":"q1_sv","name":"Việc Làm Sinh Viên TP.HCM (Gần Q.1)","url":"https://www.facebook.com/groups/487937494715847/"}],"Quận 3":[{"id":"q1_q3_q7","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"},{"id":"q3_sv","name":"Việc Làm Part-Time/Full-Time Sinh Viên TP.HCM","url":"https://www.facebook.com/groups/436938412266381/"},{"id":"q3_club","name":"Việc Làm TP.HCM Club","url":"https://www.facebook.com/groups/tphcm.vieclam.club/"}],"Bình Tân":[{"id":"btan_1","name":"Tìm Việc Làm Ở Quận Bình Tân (Gần BXMT)","url":"https://www.facebook.com/groups/timvieclamoquanbinhtan/"},{"id":"btan_2","name":"Việc Làm Bình Tân - TP.HCM","url":"https://www.facebook.com/groups/binhtan.vieclam.club/"},{"id":"q6_adj","name":"Việc Làm Quận 6 (Giáp BXMT - Bình Tân)","url":"https://www.facebook.com/groups/q6.vieclam.club/"},{"id":"bc_adj","name":"Việc Làm Bình Chánh (Giáp An Lạc - BXMT)","url":"https://www.facebook.com/groups/vieclambinhchanh.vn/"}],"Bình Thạnh":[{"id":"bt_1","name":"Tìm Việc Làm Ở Quận Bình Thạnh - Thủ Đức","url":"https://www.facebook.com/groups/timviecquanbinhthanh/"},{"id":"bt_2","name":"Việc Làm Bình Thạnh","url":"https://www.facebook.com/groups/440808332032742/"},{"id":"bt_pn_gv","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp","url":"https://www.facebook.com/groups/335953769190201/"}],"Phú Nhuận":[{"id":"bt_pn_gv","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp","url":"https://www.facebook.com/groups/335953769190201/"},{"id":"bt_2","name":"Việc Làm Bình Thạnh - Phú Nhuận","url":"https://www.facebook.com/groups/440808332032742/"},{"id":"pn_club","name":"Hội Việc Làm Thêm TP.HCM (Gần Phú Nhuận)","url":"https://www.facebook.com/groups/HoiTimViecLamThemTPHCM/"}],"Tân Bình":[{"id":"tp_tb","name":"Việc Làm Sinh Viên Tân Phú - Tân Bình","url":"https://www.facebook.com/groups/vieclamsvtanphu/"},{"id":"gv_adj","name":"Tìm Việc Quận Gò Vấp - Tân Bình","url":"https://www.facebook.com/groups/timviecquangovap/"},{"id":"tb_sv","name":"Việc Làm Sinh Viên Sài Gòn (Gần Tân Bình)","url":"https://www.facebook.com/groups/192286432234758/"}],"Gò Vấp":[{"id":"gv_1","name":"Tìm Việc Quận Gò Vấp","url":"https://www.facebook.com/groups/timviecquangovap/"},{"id":"gv_2","name":"Việc Làm Thêm Sinh Viên Quận Gò Vấp","url":"https://www.facebook.com/groups/435608519218510/"},{"id":"gv_3","name":"Việc Làm Thêm Sinh Viên Gò Vấp (Cộng Đồng)","url":"https://www.facebook.com/groups/757756271225806/"},{"id":"bt_pn_gv","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp","url":"https://www.facebook.com/groups/335953769190201/"}],"Quận 7":[{"id":"q7_q8","name":"Tìm Việc Quận 7 - Quận 8","url":"https://www.facebook.com/groups/timviecquan78/"},{"id":"q1_q3_q7","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"}],"Thủ Đức":[{"id":"bt_1","name":"Tìm Việc Làm Ở Quận Bình Thạnh - Thủ Đức","url":"https://www.facebook.com/groups/timviecquanbinhthanh/"},{"id":"td_sv","name":"Việc Làm Sinh Viên TP.HCM (Khu Đông - Thủ Đức)","url":"https://www.facebook.com/groups/487937494715847/"}],"Quận 10":[{"id":"q10_q3","name":"Việc Làm Quận 1 - Quận 3 - Quận 10 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"},{"id":"q10_them","name":"Hội Tìm Việc Làm Thêm TP.HCM","url":"https://www.facebook.com/groups/HoiTimViecLamThemTPHCM/"}],"Quận 5":[{"id":"q5_q6","name":"Việc Làm Quận 6 - Quận 5","url":"https://www.facebook.com/groups/q6.vieclam.club/"},{"id":"q5_q1","name":"Việc Làm Quận 1 - Quận 3 - Quận 5","url":"https://www.facebook.com/groups/viecllam003/"}]};
+    const DEFAULT_PWD = 'duy9999';
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramStoreCode = (urlParams.get('store') || '').trim();
+    const lockedStore = paramStoreCode ? STORES.find(s => s.code.toLowerCase() === paramStoreCode.toLowerCase()) : null;
 
-    const DEVICE_AREAS = [
-      { name: 'KV1 (Q.1 – Q.3)', districts: ['Quận 1', 'Quận 3'], sliceStart: 0 },
-      { name: 'Bình Thạnh – Phú Nhuận', districts: ['Bình Thạnh', 'Phú Nhuận'], sliceStart: 8 },
-      { name: 'Tân Bình – Gò Vấp', districts: ['Tân Bình', 'Gò Vấp'], sliceStart: 16 },
-      { name: 'Thủ Đức – Q.7 – Bình Tân – Q.10', districts: ['Thủ Đức', 'Quận 7', 'Bình Tân', 'Quận 10', 'Quận 5'], sliceStart: 24 }
-    ];
+    let batches = JSON.parse(localStorage.getItem('guta_batches_v1') || '["Tháng 12/2026"]');
+    let activeBatch = localStorage.getItem('guta_active_batch_v1') || batches[0];
+    let selectedCode = lockedStore ? lockedStore.code : (localStorage.getItem('guta_selected_store_v1') || '029.102CQ');
 
-    let activeDev = 0;
-    let extraSeed = 0;
-
-    function getDaySeed() {
-      const d = new Date();
-      return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate() + extraSeed;
-    }
-
-    function pickPolishedPost(store, variantIdx) {
-      const rate = store.region === 'KV1' ? '24.000 – 26.000đ/giờ' : '22.000 – 24.000đ/giờ';
-      const templates = [
-        `☕ GUTA CAFE ${store.district.toUpperCase()} TUYỂN ĐỒNG ĐỘI BÁN HÀNG – PHA CHẾ
-📍 Điểm làm việc: ${store.address} (${store.ward}, ${store.district})
-
-• Thu nhập: ${rate} + Thưởng chuyên cần 100K – 300K/tháng (Ca đêm 30K/h)
-• Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h
-• Không yêu cầu kinh nghiệm — được đào tạo quy trình bài bản từ đầu
-
-👉 Bạn nào ở gần ${store.district} bình luận bên dưới mình gửi link chọn ca đi làm ngay nha!`,
-
-        `✨ VIỆC LÀM GẦN NHÀ ${store.district.toUpperCase()} — GUTA CAFE TUYỂN PART-TIME / FULL-TIME
-
-📌 Chi nhánh đang thiếu ca: ${store.address}, ${store.district}
-💰 Lương rõ ràng: ${rate} (Lưu động 27K/h • Ca đêm 30K/h • PTCH 27–29K/h)
-⏰ Tự chọn ca theo lịch học/lịch thi: Sáng (06h–10h) • Trưa (10h–14h) • Chiều (14h–18h) • Tối (18h–22h)
-✅ Nhận việc đi làm ngay, môi trường trẻ trung thân thiện
-
-💬 Comment tên Quận hoặc inbox mình để xếp lịch phỏng vấn nhanh trong ngày nhé!`,
-
-        `🔥 GUTA CAFE TUYỂN GẤP NHÂN VIÊN BÁN HÀNG & PHA CHẾ TẠI ${store.district.toUpperCase()}
-
-Bạn đang tìm công việc ổn định, đi làm sát nhà, thu nhập minh bạch?
-• Địa điểm: GUTA ${store.address} — ${store.ward}, ${store.district}
-• Mức lương: ${rate} + Chuyên cần đến 300K/tháng + Thưởng KPI
-• Lộ trình lên Phụ trách Cửa hàng (27–29K/h) & Cửa hàng trưởng (7–9 triệu/tháng)
-
-👇 Để lại bình luận bên dưới, bên mình nhắn ngay thông tin nhận việc cho bạn nhé!`,
-
-        `☕ GUTA ${store.address} (${store.district}) đang cần thêm 2 bạn phụ ca sáng & chiều (4 tiếng/ca).
-💵 Lương ${rate} + chuyên cần 100–300K, ca đêm 30K/h. Không cần kinh nghiệm, chỉ cần vui vẻ chăm chỉ.
-⏰ Chọn ca linh hoạt theo lịch cá nhân: 06h–10h | 10h–14h | 14h–18h | 18h–22h.
-👉 Ai ở gần khu vực ${store.district} bình luận bên dưới mình gửi địa chỉ qua thử việc ngay nha!`
-      ];
-      return templates[variantIdx % templates.length];
-    }
-
-    function pickCommentReply(store) {
-      return `Bạn ở ${store.district} thử ghé GUTA ${store.address} nha, đang thiếu ca 4 tiếng (${store.region === 'KV1' ? '24–26K/h' : '22–24K/h'} + chuyên cần), không cần kinh nghiệm. Bạn điền nhanh vào đây để HR xếp lịch phỏng vấn gần nhà nha: https://duyphattai2026-design.github.io/tuyendung-guta/apply/?store=${encodeURIComponent(store.code)}`;
-    }
-
-    function shuffleSeed() {
-      extraSeed += 1;
-      render();
-    }
-
-    function copyText(id, btn) {
-      const el = document.getElementById(id);
-      const txt = el.value !== undefined ? el.value : el.innerText;
+    function copyStoreLink(btn) {
+      const url = new URL(window.location.href);
+      url.search = '?store=' + encodeURIComponent(selectedCode);
+      const link = url.toString();
       const done = () => {
         const old = btn.textContent;
-        btn.textContent = '✅ Đã Copy!';
-        btn.style.background = '#059669';
-        setTimeout(() => { btn.textContent = old; btn.style.background = ''; }, 1500);
-      };
-      const fallback = () => {
-        const ta = document.createElement('textarea');
-        ta.value = txt;
-        ta.style.position = 'fixed';
-        ta.style.left = '-9999px';
-        document.body.appendChild(ta);
-        ta.focus();
-        ta.select();
-        try { document.execCommand('copy'); } catch {}
-        ta.remove();
-        done();
+        btn.textContent = '✓ Đã copy link quán';
+        setTimeout(() => { btn.textContent = old; }, 1800);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(done).catch(fallback);
+        navigator.clipboard.writeText(link).then(done).catch(() => fallbackCopy(link, done));
       } else {
-        fallback();
+        fallbackCopy(link, done);
       }
     }
 
-    function toggleDone(key) {
-      const cur = localStorage.getItem(key) === '1';
-      localStorage.setItem(key, cur ? '0' : '1');
-      render();
-    }
-
-    function render() {
-      const seed = getDaySeed();
-      const dev = DEVICE_AREAS[activeDev];
-      const devStores = STORES.filter(s => dev.districts.includes(s.district));
-
-      let doneCount = 0;
-      const cards = [];
-      for (let i = 0; i < 8; i++) {
-        const gObj = TOP_GROUPS[dev.sliceStart + i];
-        const sIdx = (seed + i * 3) % devStores.length;
-        const store = devStores[sIdx];
-        const postText = pickPolishedPost(store, seed + i);
-        const cardKey = 'done_v2_' + seed + '_' + activeDev + '_' + i;
-        const isDone = localStorage.getItem(cardKey) === '1';
-        if (isDone) doneCount++;
-        const imgNum = String(((seed + activeDev * 5 + i) % 20) + 1).padStart(2, '0');
-        const imgUrl = '../images/guta_fnb_' + imgNum + '.jpg';
-
-        cards.push(`
-          <div class="card ${isDone ? 'done' : ''}">
-            <div class="card-head">
-              <span class="badge ${store.region === 'KV1' ? 'kv1' : ''}">Nhóm ${i + 1}/8 • ${store.region} • ${store.district}</span>
-              <span style="font-size:12px;color:#64748b;font-weight:600;">📍 ${store.address}</span>
-            </div>
-            <div class="group-title">${gObj.name}</div>
-            <div class="group-url">${gObj.url}</div>
-            <textarea class="post-edit" id="txt_${i}">${postText}</textarea>
-            <div class="actions">
-              <button class="btn btn-copy" onclick="copyText('txt_${i}', this)">📋 Copy Chữ</button>
-              <a class="btn btn-open" href="${gObj.url}" target="_blank">🔗 Mở Nhóm</a>
-              <button class="btn btn-done" onclick="toggleDone('${cardKey}')">${isDone ? '✅ Đã xong' : '☑️ Đánh dấu xong'}</button>
-            </div>
-            <div class="sub-link">
-              <span>Có thể sửa chữ trực tiếp ở ô trên trước khi Copy</span>
-              <a href="${imgUrl}" target="_blank">🖼️ Xem/Lưu ảnh gợi ý #${imgNum}</a>
-            </div>
-          </div>
-        `);
+    function unlockApp() {
+      const val = document.getElementById('pwdInput').value.trim();
+      if (val === DEFAULT_PWD) {
+        sessionStorage.setItem('guta_troly_auth', '1');
+        document.getElementById('lockScreen').style.display = 'none';
+        document.getElementById('appLayout').style.display = 'grid';
+        initApp();
+      } else {
+        document.getElementById('pwdErr').textContent = 'Mật khẩu chưa đúng, vui lòng thử lại!';
       }
-
-      document.getElementById('dateLabel').textContent = `📅 ${dev.name} • Đã xong ${doneCount}/8 nhóm`;
-      document.getElementById('progressBar').style.width = Math.round((doneCount / 8) * 100) + '%';
-
-      const cmtStore = devStores[seed % devStores.length];
-      cards.push(`
-        <div class="card" style="border-color:#7c3aed;">
-          <div class="card-head">
-            <span class="badge" style="background:#f5f3ff;color:#6d28d9;border-color:#ddd6fe;">💬 Mẫu Comment mời người đang tìm việc</span>
-          </div>
-          <textarea class="post-edit" style="min-height:95px;" id="txt_cmt">${pickCommentReply(cmtStore)}</textarea>
-          <div class="actions">
-            <button class="btn btn-copy" style="background:#7c3aed;" onclick="copyText('txt_cmt', this)">📋 Copy Câu Trả Lời</button>
-          </div>
-        </div>
-      `);
-
-      document.getElementById('cardsContainer').innerHTML = cards.join('');
     }
 
-    document.querySelectorAll('.tab-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeDev = Number(btn.dataset.dev);
-        render();
-      });
+    document.getElementById('pwdInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') unlockApp();
     });
 
-    render();
+    function getStateKey() {
+      return 'guta_post_state_v1_' + activeBatch;
+    }
+
+    function loadState() {
+      try { return JSON.parse(localStorage.getItem(getStateKey()) || '{}'); } catch { return {}; }
+    }
+
+    function saveState(st) {
+      localStorage.setItem(getStateKey(), JSON.stringify(st));
+    }
+
+    function getGroupsForStore(store) {
+      const local = DISTRICT_GROUPS[store.district] || DISTRICT_GROUPS['Quận 1'] || [];
+      return { local, fnb: FNB_COMMON_GROUPS };
+    }
+
+    function buildStorePostText(store) {
+      const poster = (document.getElementById('posterNameInput').value || '').trim();
+      const refParam = poster ? '&ref=' + encodeURIComponent(poster) : '';
+      const applyLink = 'https://duyphattai2026-design.github.io/tuyendung-guta/apply/?store=' + encodeURIComponent(store.code) + refParam;
+      return `☕ GUTA CAFE ${store.address.toUpperCase()} (${store.district}) TUYỂN DỤNG ĐỒNG ĐỘI
+
+📍 Địa điểm: ${store.address}, ${store.ward}, ${store.district} (Mã CH: ${store.code})
+💰 Thu nhập (${store.region}): ${store.pay_range} + Chuyên cần 100K–300K/tháng (Ca đêm 30K/h)
+⏰ Ca 4 tiếng linh hoạt: 06h–10h | 10h–14h | 14h–18h | 18h–22h
+✅ Không yêu cầu kinh nghiệm — được hướng dẫn quy trình từ đầu
+
+👉 Nộp hồ sơ nhanh (15 giây): ${applyLink}
+📞 Liên hệ Zalo/SĐT: 0964.027.657${poster ? ' (Người hỗ trợ: ' + poster + ')' : ''}`;
+    }
+
+    function renderBatches() {
+      const sel = document.getElementById('batchSelect');
+      sel.innerHTML = batches.map(b => `<option value="${b}" ${b === activeBatch ? 'selected' : ''}>${b}</option>`).join('');
+      document.getElementById('batchLabelFoot').textContent = activeBatch;
+    }
+
+    function createNewBatch() {
+      const name = prompt('Nhập tên đợt tuyển mới (VD: Đợt 2 - Tháng 12/2026 hoặc Tháng 01/2027):');
+      if (!name || !name.trim()) return;
+      const clean = name.trim();
+      if (!batches.includes(clean)) batches.unshift(clean);
+      activeBatch = clean;
+      localStorage.setItem('guta_batches_v1', JSON.stringify(batches));
+      localStorage.setItem('guta_active_batch_v1', activeBatch);
+      renderBatches();
+      renderSidebar();
+      renderStoreDetail();
+    }
+
+    function renderOmFilter() {
+      const oms = Array.from(new Set(STORES.map(s => s.om)));
+      const sel = document.getElementById('omFilter');
+      sel.innerHTML = `<option value="">Tất cả ${oms.length} cụm (${STORES.length} quán)</option>` +
+        oms.map(om => `<option value="${om}">${om}</option>`).join('');
+    }
+
+    function renderSidebar() {
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      const om = document.getElementById('omFilter').value;
+      const state = loadState();
+
+      const filtered = STORES.filter(s => {
+        if (om && s.om !== om) return false;
+        if (q && !(s.address + ' ' + s.district + ' ' + s.code + ' ' + s.am).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('storeList').innerHTML = filtered.map(s => {
+        const { local, fnb } = getGroupsForStore(s);
+        const total = local.length + fnb.length;
+        const storeMap = state[s.code] || {};
+        const done = [...local, ...fnb].filter(g => storeMap[g.url]?.done).length;
+        return `
+          <div class="store-item ${s.code === selectedCode ? 'active' : ''}" onclick="selectStore('${s.code}')">
+            <div class="store-item-top">
+              <span>${s.address}</span>
+              <span class="pill-mini">${done}/${total}</span>
+            </div>
+            <div class="store-item-sub">
+              <span>${s.district} • ${s.region}</span>
+              <span>${s.code}</span>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function selectStore(code) {
+      selectedCode = code;
+      localStorage.setItem('guta_selected_store_v1', code);
+      renderSidebar();
+      renderStoreDetail();
+    }
+
+    function renderGroupRows(containerId, groups, store, stateMap) {
+      const container = document.getElementById(containerId);
+      const posterIdx = (STORES.findIndex(x => x.code === store.code) % 20) + 1;
+      const imgNum = String(posterIdx).padStart(2, '0');
+      const imgUrl = '../images/guta_fnb_' + imgNum + '.jpg';
+
+      container.innerHTML = groups.map((g, idx) => {
+        const rec = stateMap[g.url];
+        const isDone = !!(rec && rec.done);
+        return `
+          <div class="group-row">
+            <div class="group-left">
+              <span class="status-badge ${isDone ? 'done' : 'wait'}">${isDone ? 'Đã đăng' : 'Chưa đăng'}</span>
+              <div>
+                <div class="group-name">${g.name}</div>
+                <div class="group-sub">${isDone ? `<b>${rec.by}</b> đã đánh dấu • ${rec.time}` : `Tin và ảnh tuyển của ${store.address}`}</div>
+              </div>
+            </div>
+            <div class="group-btns">
+              <button class="gbtn" onclick="copyCurrentPost(this)">Sao chép tin</button>
+              <a class="gbtn" href="${imgUrl}" download="guta_${store.code}_${imgNum}.jpg" target="_blank">Tải ảnh</a>
+              <a class="gbtn dark" href="${g.url}" target="_blank">Mở nhóm ↗</a>
+              <button class="gbtn ${isDone ? 'undo' : ''}" onclick="toggleGroupDone('${store.code}', '${g.url}')">${isDone ? 'Hủy đánh dấu' : 'Đánh dấu đã đăng'}</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderStoreDetail() {
+      const store = STORES.find(s => s.code === selectedCode) || STORES[0];
+      const { local, fnb } = getGroupsForStore(store);
+      const state = loadState();
+      const storeMap = state[store.code] || {};
+      const total = local.length + fnb.length;
+      const done = [...local, ...fnb].filter(g => storeMap[g.url]?.done).length;
+
+      document.getElementById('breadcrumb').textContent = `Tuyển dụng / ${store.om} / ${store.address}`;
+      document.getElementById('storeTitle').textContent = store.address;
+      document.getElementById('storeMeta').textContent = `${store.om} • AM ${store.am} • ${store.ward}, ${store.district} (${store.region}: ${store.pay_range}) • Mã CH: ${store.code}`;
+      document.getElementById('statAssigned').textContent = total;
+      document.getElementById('statPending').textContent = total - done;
+      document.getElementById('statDone').textContent = done;
+
+      document.getElementById('postTemplateBox').value = buildStorePostText(store);
+      renderGroupRows('localGroupsList', local, store, storeMap);
+      renderGroupRows('fnbGroupsList', fnb, store, storeMap);
+    }
+
+    function toggleGroupDone(storeCode, groupUrl) {
+      const state = loadState();
+      if (!state[storeCode]) state[storeCode] = {};
+      const cur = state[storeCode][groupUrl];
+      if (cur && cur.done) {
+        delete state[storeCode][groupUrl];
+      } else {
+        const poster = (document.getElementById('posterNameInput').value || '').trim() || 'Nhân sự GUTA';
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' ' + now.toLocaleDateString('vi-VN');
+        state[storeCode][groupUrl] = { done: true, by: poster, time: timeStr };
+      }
+      saveState(state);
+      renderSidebar();
+      renderStoreDetail();
+    }
+
+    function copyCurrentPost(btn) {
+      const txt = document.getElementById('postTemplateBox').value;
+      const done = () => {
+        const old = btn.textContent;
+        btn.textContent = '✅ Đã sao chép!';
+        setTimeout(() => btn.textContent = old, 1400);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done).catch(() => fallbackCopy(txt, done));
+      } else {
+        fallbackCopy(txt, done);
+      }
+    }
+
+    function fallbackCopy(txt, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch {}
+      ta.remove(); cb();
+    }
+
+    function openOverview() {
+      const state = loadState();
+      const byPoster = {};
+      const byStore = [];
+
+      for (const s of STORES) {
+        const map = state[s.code] || {};
+        const entries = Object.values(map).filter(v => v && v.done);
+        if (entries.length > 0) {
+          byStore.push({ store: s, count: entries.length, people: Array.from(new Set(entries.map(e => e.by))).join(', ') });
+          for (const e of entries) byPoster[e.by] = (byPoster[e.by] || 0) + 1;
+        }
+      }
+
+      const posterRows = Object.entries(byPoster).map(([name, cnt]) => `<tr><td><b>${name}</b></td><td>${cnt} lượt đăng</td></tr>`).join('') || '<tr><td colspan="2">Chưa có ai đánh dấu đăng bài trong đợt này.</td></tr>';
+      const storeRows = byStore.map(x => `<tr><td><b>${x.store.address}</b> (${x.store.district})</td><td>${x.count} nhóm</td><td>${x.people}</td></tr>`).join('') || '<tr><td colspan="3">Chưa có cửa hàng nào được đánh dấu đăng bài.</td></tr>';
+
+      document.getElementById('ovBatchName').textContent = activeBatch;
+      document.getElementById('overviewBody').innerHTML = `
+        <h4>👤 Thống kê theo Người đăng</h4>
+        <table><thead><tr><th>Người đăng</th><th>Tổng số nhóm đã đăng</th></tr></thead><tbody>${posterRows}</tbody></table>
+        <h4 style="margin-top:16px;">🏪 Thống kê theo Cửa hàng đã triển khai (${byStore.length}/103 quán)</h4>
+        <table><thead><tr><th>Cửa hàng</th><th>Đã đăng</th><th>Người thực hiện</th></tr></thead><tbody>${storeRows}</tbody></table>
+      `;
+      document.getElementById('overviewModal').classList.add('open');
+    }
+
+    function closeOverview() {
+      document.getElementById('overviewModal').classList.remove('open');
+    }
+
+    function initApp() {
+      renderBatches();
+      renderOmFilter();
+      const posterKey = lockedStore ? ('guta_poster_name_' + lockedStore.code) : 'guta_poster_name_v1';
+      const savedPoster = localStorage.getItem(posterKey);
+      if (savedPoster) {
+        document.getElementById('posterNameInput').value = savedPoster;
+      } else if (lockedStore) {
+        document.getElementById('posterNameInput').value = lockedStore.sm ? ('SM ' + lockedStore.sm) : 'Quản lý quán';
+      }
+
+      document.getElementById('searchInput').addEventListener('input', renderSidebar);
+      document.getElementById('omFilter').addEventListener('change', renderSidebar);
+      document.getElementById('posterNameInput').addEventListener('input', e => {
+        localStorage.setItem(posterKey, e.target.value);
+        renderStoreDetail();
+      });
+      document.getElementById('batchSelect').addEventListener('change', e => {
+        activeBatch = e.target.value;
+        localStorage.setItem('guta_active_batch_v1', activeBatch);
+        document.getElementById('batchLabelFoot').textContent = activeBatch;
+        renderSidebar();
+        renderStoreDetail();
+      });
+
+      if (!lockedStore) renderSidebar();
+      renderStoreDetail();
+    }
+
+    if (lockedStore) {
+      document.body.classList.add('store-only');
+      document.title = lockedStore.address + ' — Đăng tin tuyển dụng GUTA';
+      document.getElementById('lockScreen').style.display = 'none';
+      document.getElementById('appLayout').style.display = 'grid';
+      initApp();
+    } else if (sessionStorage.getItem('guta_troly_auth') === '1') {
+      document.getElementById('lockScreen').style.display = 'none';
+      document.getElementById('appLayout').style.display = 'grid';
+      initApp();
+    }
   </script>
 </body>
 </html>
