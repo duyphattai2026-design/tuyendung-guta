@@ -166,6 +166,7 @@
             <span>📅 Đợt:</span>
             <select id="batchSelect"></select>
           </div>
+          <span id="syncStatusPill" class="ctrl-pill" style="font-size:12px;cursor:pointer;" title="Bấm để đồng bộ ngay với Google Sheets" onclick="syncFromSheet(true)">🔄 Đang đồng bộ...</span>
           <button class="btn-top admin-only" onclick="copyStoreLink(this)">🔗 Copy link riêng quán này</button>
           <button class="btn-top admin-only" onclick="createNewBatch()">+ Đợt mới</button>
           <button class="btn-top primary admin-only" onclick="openOverview()">📊 Tổng quan đăng tin</button>
@@ -228,6 +229,7 @@
     const FNB_COMMON_GROUPS = [{"id":"fnb_293k","name":"Tuyển Dụng Pha Chế, Phục Vụ Quán Cafe, Nhà Hàng (293K TV)","url":"https://www.facebook.com/groups/tuyendungvnvp/"},{"id":"fnb_146k","name":"Tuyển Dụng Nhân Viên Quán Cà Phê TP.HCM (146K TV)","url":"https://www.facebook.com/groups/334310929360294/"},{"id":"fnb_101k","name":"Hội Tìm Việc & Tuyển Pha Chế Cafe Trà Sữa TPHCM (101K TV)","url":"https://www.facebook.com/groups/434958076143639/"},{"id":"fnb_66k","name":"Tuyển Dụng Pha Chế Phục Vụ Tại Sài Gòn (66K TV)","url":"https://www.facebook.com/groups/tuyendungphachephucvu/"},{"id":"fnb_40k","name":"Tuyển Dụng Việc Làm Pha Chế Phục Vụ TP.HCM F&B (40K TV)","url":"https://www.facebook.com/groups/vieclamfnbhochiminh/"},{"id":"fnb_78k","name":"Việc Làm Nhà Hàng: Phục Vụ, Thu Ngân (78K TV)","url":"https://www.facebook.com/groups/1156825864966066/"},{"id":"fnb_cafe","name":"Việc Làm Cho Quán Cafe / Trà Sữa TP.HCM","url":"https://www.facebook.com/groups/1467470503966081/"},{"id":"fnb_59k","name":"Tuyển Dụng Nhân Viên Bán Hàng Part-time/Full-time HCM (59K TV)","url":"https://www.facebook.com/groups/vieclamsalehcm/"}];
     const DISTRICT_GROUPS = {"Quận 1":[{"id":"q1_q3_q7","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"},{"id":"q1_tphcm","name":"Việc Làm Nhanh Tại TP.HCM (Trung tâm)","url":"https://www.facebook.com/groups/ViecLamNhanhTaiTPHCM/"},{"id":"q1_sv","name":"Việc Làm Sinh Viên TP.HCM (Gần Q.1)","url":"https://www.facebook.com/groups/487937494715847/"}],"Quận 3":[{"id":"q1_q3_q7","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"},{"id":"q3_sv","name":"Việc Làm Part-Time/Full-Time Sinh Viên TP.HCM","url":"https://www.facebook.com/groups/436938412266381/"},{"id":"q3_club","name":"Việc Làm TP.HCM Club","url":"https://www.facebook.com/groups/tphcm.vieclam.club/"}],"Bình Tân":[{"id":"btan_1","name":"Tìm Việc Làm Ở Quận Bình Tân (Gần BXMT)","url":"https://www.facebook.com/groups/timvieclamoquanbinhtan/"},{"id":"btan_2","name":"Việc Làm Bình Tân - TP.HCM","url":"https://www.facebook.com/groups/binhtan.vieclam.club/"},{"id":"q6_adj","name":"Việc Làm Quận 6 (Giáp BXMT - Bình Tân)","url":"https://www.facebook.com/groups/q6.vieclam.club/"},{"id":"bc_adj","name":"Việc Làm Bình Chánh (Giáp An Lạc - BXMT)","url":"https://www.facebook.com/groups/vieclambinhchanh.vn/"}],"Bình Thạnh":[{"id":"bt_1","name":"Tìm Việc Làm Ở Quận Bình Thạnh - Thủ Đức","url":"https://www.facebook.com/groups/timviecquanbinhthanh/"},{"id":"bt_2","name":"Việc Làm Bình Thạnh","url":"https://www.facebook.com/groups/440808332032742/"},{"id":"bt_pn_gv","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp","url":"https://www.facebook.com/groups/335953769190201/"}],"Phú Nhuận":[{"id":"bt_pn_gv","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp","url":"https://www.facebook.com/groups/335953769190201/"},{"id":"bt_2","name":"Việc Làm Bình Thạnh - Phú Nhuận","url":"https://www.facebook.com/groups/440808332032742/"},{"id":"pn_club","name":"Hội Việc Làm Thêm TP.HCM (Gần Phú Nhuận)","url":"https://www.facebook.com/groups/HoiTimViecLamThemTPHCM/"}],"Tân Bình":[{"id":"tp_tb","name":"Việc Làm Sinh Viên Tân Phú - Tân Bình","url":"https://www.facebook.com/groups/vieclamsvtanphu/"},{"id":"gv_adj","name":"Tìm Việc Quận Gò Vấp - Tân Bình","url":"https://www.facebook.com/groups/timviecquangovap/"},{"id":"tb_sv","name":"Việc Làm Sinh Viên Sài Gòn (Gần Tân Bình)","url":"https://www.facebook.com/groups/192286432234758/"}],"Gò Vấp":[{"id":"gv_1","name":"Tìm Việc Quận Gò Vấp","url":"https://www.facebook.com/groups/timviecquangovap/"},{"id":"gv_2","name":"Việc Làm Thêm Sinh Viên Quận Gò Vấp","url":"https://www.facebook.com/groups/435608519218510/"},{"id":"gv_3","name":"Việc Làm Thêm Sinh Viên Gò Vấp (Cộng Đồng)","url":"https://www.facebook.com/groups/757756271225806/"},{"id":"bt_pn_gv","name":"Việc Làm Phú Nhuận - Bình Thạnh - Gò Vấp","url":"https://www.facebook.com/groups/335953769190201/"}],"Quận 7":[{"id":"q7_q8","name":"Tìm Việc Quận 7 - Quận 8","url":"https://www.facebook.com/groups/timviecquan78/"},{"id":"q1_q3_q7","name":"Việc Làm Quận 1 - Quận 3 - Quận 7 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"}],"Thủ Đức":[{"id":"bt_1","name":"Tìm Việc Làm Ở Quận Bình Thạnh - Thủ Đức","url":"https://www.facebook.com/groups/timviecquanbinhthanh/"},{"id":"td_sv","name":"Việc Làm Sinh Viên TP.HCM (Khu Đông - Thủ Đức)","url":"https://www.facebook.com/groups/487937494715847/"}],"Quận 10":[{"id":"q10_q3","name":"Việc Làm Quận 1 - Quận 3 - Quận 10 TP.HCM","url":"https://www.facebook.com/groups/viecllam003/"},{"id":"q10_them","name":"Hội Tìm Việc Làm Thêm TP.HCM","url":"https://www.facebook.com/groups/HoiTimViecLamThemTPHCM/"}],"Quận 5":[{"id":"q5_q6","name":"Việc Làm Quận 6 - Quận 5","url":"https://www.facebook.com/groups/q6.vieclam.club/"},{"id":"q5_q1","name":"Việc Làm Quận 1 - Quận 3 - Quận 5","url":"https://www.facebook.com/groups/viecllam003/"}]};
     const DEFAULT_PWD = 'duy9999';
+    const SYNC_API_URL = 'https://script.google.com/macros/s/AKfycbzkfOneWvnTphlBEvfo34ZGUw3oJCLbQcQz1yokdvvhh7H90K8TsrOIZInnxvcqtON7Uw/exec';
     const urlParams = new URLSearchParams(window.location.search);
     const paramStoreCode = (urlParams.get('store') || '').trim();
     const lockedStore = paramStoreCode ? STORES.find(s => s.code.toLowerCase() === paramStoreCode.toLowerCase()) : null;
@@ -317,6 +319,12 @@
       renderBatches();
       renderSidebar();
       renderStoreDetail();
+      const poster = (document.getElementById('posterNameInput').value || '').trim() || 'Admin';
+      fetch(SYNC_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action: 'create_batch', batch: clean, by: poster })
+      }).catch(() => {});
     }
 
     function renderOmFilter() {
@@ -411,21 +419,86 @@
       renderGroupRows('fnbGroupsList', fnb, store, storeMap);
     }
 
+    async function syncFromSheet(manual) {
+      const pill = document.getElementById('syncStatusPill');
+      if (manual && pill) pill.textContent = '🔄 Đang đồng bộ...';
+      try {
+        const res = await fetch(SYNC_API_URL + '?action=get_post_state&batch=' + encodeURIComponent(activeBatch) + '&_t=' + Date.now());
+        const data = await res.json();
+        if (data && data.success && data.state) {
+          saveState(data.state);
+          if (Array.isArray(data.batches)) {
+            let changed = false;
+            for (const b of data.batches) {
+              if (b && !batches.includes(b)) { batches.push(b); changed = true; }
+            }
+            if (changed) {
+              localStorage.setItem('guta_batches_v1', JSON.stringify(batches));
+              renderBatches();
+            }
+          }
+          if (!lockedStore) renderSidebar();
+          renderStoreDetail();
+          const nowStr = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+          if (pill) pill.textContent = '☁️ Đã đồng bộ ' + nowStr;
+          return;
+        }
+        if (pill) pill.textContent = '⚠️ Chưa bật sync';
+      } catch (err) {
+        if (pill) pill.textContent = '⚠️ Lưu tạm trên máy';
+      }
+    }
+
+    async function pushPostStateToSheet(storeCode, groupUrl, done, by, timeStr) {
+      const pill = document.getElementById('syncStatusPill');
+      if (pill) pill.textContent = '🔄 Đang lưu Sheets...';
+      try {
+        const res = await fetch(SYNC_API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            action: 'set_post_state',
+            batch: activeBatch,
+            store_code: storeCode,
+            group_url: groupUrl,
+            done: done,
+            by: by,
+            time: timeStr
+          })
+        });
+        const data = await res.json();
+        if (data && data.success) {
+          const nowStr = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+          if (pill) pill.textContent = '☁️ Đã lưu ' + nowStr;
+          return;
+        }
+        if (pill) pill.textContent = '⚠️ Chưa lưu được Sheets';
+      } catch (err) {
+        if (pill) pill.textContent = '⚠️ Lưu tạm trên máy';
+      }
+    }
+
     function toggleGroupDone(storeCode, groupUrl) {
       const state = loadState();
       if (!state[storeCode]) state[storeCode] = {};
       const cur = state[storeCode][groupUrl];
+      let nextDone = false;
+      let poster = '';
+      let timeStr = '';
       if (cur && cur.done) {
         delete state[storeCode][groupUrl];
+        nextDone = false;
       } else {
-        const poster = (document.getElementById('posterNameInput').value || '').trim() || 'Nhân sự GUTA';
+        poster = (document.getElementById('posterNameInput').value || '').trim() || 'Nhân sự GUTA';
         const now = new Date();
-        const timeStr = now.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' ' + now.toLocaleDateString('vi-VN');
+        timeStr = now.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }) + ' ' + now.toLocaleDateString('vi-VN');
         state[storeCode][groupUrl] = { done: true, by: poster, time: timeStr };
+        nextDone = true;
       }
       saveState(state);
-      renderSidebar();
+      if (!lockedStore) renderSidebar();
       renderStoreDetail();
+      pushPostStateToSheet(storeCode, groupUrl, nextDone, poster, timeStr);
     }
 
     function copyCurrentPost(btn) {
@@ -504,10 +577,13 @@
         document.getElementById('batchLabelFoot').textContent = activeBatch;
         renderSidebar();
         renderStoreDetail();
+        syncFromSheet(true);
       });
 
       if (!lockedStore) renderSidebar();
       renderStoreDetail();
+      syncFromSheet(false);
+      setInterval(() => syncFromSheet(false), 25000);
     }
 
     if (lockedStore) {
